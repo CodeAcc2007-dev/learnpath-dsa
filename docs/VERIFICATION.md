@@ -30,7 +30,7 @@ These are browser viewport checks, not physical-phone acceptance. Personal progr
 
 ## Independent finish review
 
-A fresh manual source/craft review checked the supplied desktop/mobile course captures, curriculum, export/privacy behavior and implementation. Two material findings were corrected: same-result retrieval scheduling and repeated-problem session links. The reviewer independently reran all eight tests and scored both resolved, with a scoped **ship** disposition. A later integration capture exposed global progress-bar styling; a scoped style correction isolates the DSA track/fill from the original app theme.
+A fresh manual source/craft review checked the supplied desktop/mobile course captures, curriculum, export/privacy behavior and implementation. Two material findings were corrected: same-result retrieval scheduling and repeated-problem session links. The reviewer independently reran all eight tests and scored both resolved, with a scoped **ship** disposition. A later integration capture exposed global progress-bar styling; a scoped style correction isolates the DSA track/fill from the original app theme. The reviewer then inspected zero and nonzero integrated captures and scored this finding resolved with a scoped ship disposition.
 
 The automated design detector could not execute because its installed launcher lacked executable permission. No detector pass is claimed. Visual/source review and standard lint/build are distinct checks. Design documentation and component examples were extracted from the final implemented system by a separate documenter.
 
@@ -41,3 +41,7 @@ The course was added as an independent lazy-loaded route and navigation entry. I
 ## Distribution boundary
 
 The public edition is restricted to DSA source, attributed handouts, metadata, tests and documentation. It excludes databases, existing course playlists, browser progress, credentials, caches, node_modules and local review captures. Public repository and clean-clone verification are recorded at release completion; the read-only CI workflow repeats the package checks without requiring account tokens or an AI service.
+
+## Public clone release check
+
+The public repository was cloned anonymously at commit `b9e85aaf67a6dd6e951a8cfb55d5c56a67b53773`. All 48 published files matched the release allowlist by SHA-256, with no extra tracked files. In that fresh clone, `npm ci`, `npm run check` and `npm start -- --port 5175` passed. The actual browser rendered the course with empty personal progress and no console errors; all 10 handouts were served with their original hashes. GitHub Actions also completed the read-only check workflow successfully for that code commit.
