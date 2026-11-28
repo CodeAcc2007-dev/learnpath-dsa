@@ -1,216 +1,50 @@
-import test from "node:test";
-import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import { sessionPracticeModule } from "../src/dsa/session-target.ts";
-import {
-  emptyProgress,
-  exportProgress,
-  FILE_LIMIT,
-  independentIds,
-  isDue,
-  mergeProgress,
-  parseProgress,
-  setAttempt,
-  validSubmission,
-} from "../src/dsa/progress.ts";
-const rules = {
-  id: "test-course",
-  keys: new Set(["a:1", "b:1", "b:2"]),
-  moduleIds: new Set(["a", "b"]),
-  sessionIds: new Set(["1", "2"]),
-};
-const now = new Date("2026-11-28T06:00:00Z");
-test("same problem in different patterns retains independent approach records and deduplicated totals", () => {
-  let p = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    { status: "independent" },
-    now,
-  );
-  p = setAttempt(p, "b:1", { status: "with_help" }, now);
-  assert.equal(p.attempts["a:1"]!.status, "independent");
-  assert.equal(p.attempts["b:1"]!.status, "with_help");
-  assert.deepEqual([...independentIds(p)], [1]);
-  assert.deepEqual(p.studied, {});
-  assert.deepEqual(p.sessions, {});
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {emptyProgress,parseProgress,applyProgress,toggleVideo,togglePractice,safeUrl} from '../src/local-progress.ts';
+const catalog=JSON.parse(readFileSync(new URL('../src/data/dsa-course.json',import.meta.url),'utf8'));
+const track=catalog.track, first=track.units[0], id=first.video_ids[0];
+test('video completion and undo update its section without completing practice',()=>{
+ let p=emptyProgress();for(const id of first.video_ids)p=toggleVideo(p,track,id);
+ assert.equal(p.units[first.id],'done');assert.deepEqual(p.practice,{});
+ p=toggleVideo(p,track,id);assert.equal(p.units[first.id],'in_progress');assert.equal(applyProgress(track,p).playlists.flatMap((p:any)=>p.videos).find((v:any)=>v.id===id).completed,false);
+ for(const other of first.video_ids.filter((x:string)=>x!==id))p=toggleVideo(p,track,other);
+ assert.equal(p.units[first.id],'available');
 });
-test("helped work returns earlier; retrieval dates do not reset on note edits", () => {
-  let p = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    { status: "with_help" },
-    now,
-  );
-  assert.equal(p.attempts["a:1"]!.reviewAt, "2026-11-30T06:00:00.000Z");
-  p = setAttempt(
-    p,
-    "a:1",
-    { notes: "my invariant" },
-    new Date("2026-11-29T06:00:00Z"),
-  );
-  assert.equal(p.attempts["a:1"]!.reviewAt, "2026-11-30T06:00:00.000Z");
-  assert.equal(isDue(p.attempts["a:1"]!, now.getTime()), false);
-  assert.equal(
-    isDue(p.attempts["a:1"]!, new Date("2026-11-30T06:00:00Z").getTime()),
-    true,
-  );
-  p = setAttempt(p, "a:1", { status: "independent" }, now);
-  assert.equal(p.attempts["a:1"]!.reviewAt, "2026-12-05T06:00:00.000Z");
-  p = setAttempt(p, "a:1", { status: "revisit" }, now);
-  assert.equal(isDue(p.attempts["a:1"]!, now.getTime()), true);
+test('practice completion does not mark its video complete and validates section ownership',()=>{
+ const q=first.practice_items[0],p=togglePractice(emptyProgress(),track,first.id,q.id);
+ assert.equal(p.practice[q.id],true);assert.deepEqual(p.videos,{});
+ assert.throws(()=>togglePractice(p,track,track.units[1].id,q.id));
 });
-test("friend export strips personal data and cannot be restored as a personal backup", () => {
-  const p = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    {
-      notes: "private",
-      submission: "https://leetcode.com/submissions/detail/123/",
-      status: "independent",
-    },
-    now,
-  );
-  const peer = exportProgress(p, "peer");
-  assert.equal(peer.attempts["a:1"]!.notes, "");
-  assert.equal(peer.attempts["a:1"]!.submission, "");
-  assert.equal(p.attempts["a:1"]!.notes, "private");
-  assert.doesNotThrow(() => parseProgress(JSON.stringify(peer), rules, "peer"));
-  assert.throws(() => parseProgress(JSON.stringify(peer), rules, "backup"));
-  assert.throws(() => mergeProgress(p, peer));
+test('separate assigned chapters of the same source retain separate completion',()=>{
+ const vectors='dsa-striver-a2z-video-stl-vectors',heap='dsa-striver-a2z-video-stl-priority';
+ const p=toggleVideo(emptyProgress(),track,vectors);assert.equal(p.videos[heap],undefined);
+ assert.equal(catalog.lessons[vectors].videoId,catalog.lessons[heap].videoId);
+ assert.notDeepEqual(catalog.lessons[vectors].clip,catalog.lessons[heap].clip);
 });
-test("backup merge preserves newer attempts and completion from either copy", () => {
-  let old = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    { status: "with_help", notes: "old" },
-    now,
-  );
-  old.studied.a = true;
-  old.sessions["1"] = true;
-  let current = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    { status: "independent", notes: "new" },
-    new Date("2026-12-01T00:00:00Z"),
-  );
-  current.studied.b = true;
-  current.sessions["2"] = true;
-  const merged = mergeProgress(
-    current,
-    parseProgress(
-      JSON.stringify(exportProgress(old, "backup")),
-      rules,
-      "backup",
-    ),
-  );
-  assert.equal(merged.attempts["a:1"]!.notes, "new");
-  assert.deepEqual(merged.studied, { b: true, a: true });
-  assert.deepEqual(merged.sessions, { "1": true, "2": true });
+test('stored progress round-trips without mutating the original curriculum',()=>{
+ const p=toggleVideo(emptyProgress(),track,id);const parsed=parseProgress(JSON.stringify(p),track);const rendered=applyProgress(track,parsed);
+ assert.equal(rendered.playlists.flatMap((p:any)=>p.videos).find((v:any)=>v.id===id).completed,true);
+ assert.equal(track.playlists.flatMap((p:any)=>p.videos).find((v:any)=>v.id===id).completed,false);
+ assert.deepEqual(parsed,p);
 });
-test("malformed, unrelated, dangerous and oversized imports are rejected atomically", () => {
-  const valid = exportProgress(
-    setAttempt(emptyProgress(rules.id), "a:1", { status: "attempted" }, now),
-    "backup",
-  );
-  const corruptions = [
-    {},
-    { ...valid, version: 2 },
-    { ...valid, curriculumId: "other" },
-    { ...valid, attempts: { "unknown:9": valid.attempts["a:1"] } },
-    { ...valid, studied: { unknown: true } },
-    { ...valid, sessions: { 99: true } },
-    {
-      ...valid,
-      attempts: { "a:1": { ...valid.attempts["a:1"], status: "constructor" } },
-    },
-    {
-      ...valid,
-      attempts: {
-        "a:1": { ...valid.attempts["a:1"], submission: "javascript:alert(1)" },
-      },
-    },
-    {
-      ...valid,
-      attempts: { "a:1": { ...valid.attempts["a:1"], reviewAt: "never" } },
-    },
-  ];
-  for (const x of corruptions)
-    assert.throws(() => parseProgress(JSON.stringify(x), rules, "backup"));
-  assert.throws(() => parseProgress("{", rules, "backup"));
-  assert.throws(
-    () => parseProgress(" ".repeat(FILE_LIMIT + 1), rules, "backup"),
-    /smaller than 5 MB/,
-  );
-  assert.throws(() =>
-    parseProgress(
-      '{"version":1,"curriculumId":"test-course","kind":"backup","exportedAt":"2026-11-28","attempts":{},"studied":{"__proto__":true},"sessions":{}}',
-      rules,
-      "backup",
-    ),
-  );
-  assert.equal(({} as Record<string, unknown>).polluted, undefined);
+test('corrupt, unrelated and prototype-named saved fields are rejected',()=>{
+ const p=emptyProgress();
+ for(const v of [{...p,version:1},{...p,videos:{unknown:true}},{...p,units:{[first.id]:'invented'}},{...p,practice:{unknown:true}},{...p,streaks:[{id:'x',track_id:'another-course',date:'2026-11-28',minutes_logged:2,completed:false}]}])assert.throws(()=>parseProgress(JSON.stringify(v),track));
+ assert.throws(()=>parseProgress('{',track));assert.throws(()=>parseProgress('{"version":2,"videos":{"__proto__":true},"practice":{},"units":{},"streaks":[],"extras":[]}',track));assert.deepEqual(p,emptyProgress());
 });
-test("submission URLs cannot inject another protocol, host or credentials", () => {
-  for (const url of [
-    "javascript:alert(1)",
-    "https://leetcode.com.evil.test/submissions/1",
-    "http://leetcode.com/submissions/1",
-    "https://user:pass@leetcode.com/submissions/1",
-    "https://leetcode.com/problems/two-sum/",
-  ])
-    assert.equal(validSubmission(url), false);
-  assert.equal(
-    validSubmission("https://leetcode.com/submissions/detail/123/"),
-    true,
-  );
-  assert.equal(validSubmission(""), true);
+test('extra practice is restricted to valid sections and safe HTTPS links',()=>{
+ for(const s of ['javascript:alert(1)','data:text/html,hi','http://example.com'])assert.equal(safeUrl(s),false);
+ assert.equal(safeUrl('https://leetcode.com/problems/two-sum/'),true);
+ const p=emptyProgress();p.extras.push({id:'custom-extra',unit_id:first.id,kind:'external',title:'My reference',url:'https://example.com/',source_note:'',completed:false});
+ const parsed=parseProgress(JSON.stringify(p),track);assert(applyProgress(track,parsed).units[0].practice_items.some((x:any)=>x.id==='custom-extra'));
+ assert.throws(()=>parseProgress(JSON.stringify({...p,extras:[{...p.extras[0],url:'javascript:alert(1)'}]}),track));
 });
-test("same-result independent retrieval advances the review without changing other approaches", () => {
-  let p = setAttempt(
-    emptyProgress(rules.id),
-    "a:1",
-    { status: "independent" },
-    new Date("2026-11-01T00:00:00Z"),
-  );
-  assert.equal(
-    isDue(p.attempts["a:1"]!, new Date("2026-11-10T00:00:00Z").getTime()),
-    true,
-  );
-  p = setAttempt(
-    p,
-    "a:1",
-    { status: "independent" },
-    new Date("2026-11-10T00:00:00Z"),
-  );
-  assert.equal(p.attempts["a:1"]!.reviewAt, "2026-11-17T00:00:00.000Z");
-  assert.equal(
-    isDue(p.attempts["a:1"]!, new Date("2026-11-10T00:00:00Z").getTime()),
-    false,
-  );
-  assert.equal(p.attempts["b:1"], undefined);
-});
-test("real repeated-problem sessions preserve prefix and recursive approach targets", () => {
-  const c = JSON.parse(
-    readFileSync(new URL("../src/dsa/catalog.json", import.meta.url), "utf8"),
-  );
-  const prefix = c.sessions.find(
-    (s: { moduleId: string; problemIds: number[] }) =>
-      s.moduleId === "prefix" && s.problemIds.includes(1480),
-  );
-  const recursion = c.sessions.find(
-    (s: { moduleId: string; problemIds: number[] }) =>
-      s.moduleId === "recursion" && s.problemIds.includes(344),
-  );
-  assert(prefix);
-  assert(recursion);
-  assert.equal(
-    sessionPracticeModule(prefix.moduleId, 1480, c.modules),
-    "prefix",
-  );
-  assert.equal(
-    sessionPracticeModule(recursion.moduleId, 344, c.modules),
-    "recursion",
-  );
-  assert.equal(sessionPracticeModule("cpp", 199, c.modules), "tree-bfs");
-  assert.throws(() => sessionPracticeModule("cpp", 999999, c.modules));
+test('study time and streaks derive from this course alone',()=>{
+ const p=emptyProgress(),now=new Date(),yesterday=new Date();yesterday.setDate(now.getDate()-1);
+ const fmt=(d:Date)=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+ p.streaks=[now,yesterday].map((d,i)=>({id:'study-'+i,track_id:track.id,date:fmt(d),minutes_logged:120,completed:true}));
+ const t=applyProgress(track,p);assert.equal(t.total_minutes,240);assert.equal(t.current_streak,2);
+ p.streaks[0].completed=false;p.streaks[0].minutes_logged=20;
+ assert.equal(applyProgress(track,p).current_streak,1);
 });
