@@ -1,324 +1,794 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T01:23:50.926257+00:00",
+  "generatedAt": "2026-11-28T02:10:01.783584+00:00",
   "title": "Design System: LearnPath DSA",
   "extensions": {
     "colorMeta": {
       "page": {
         "role": "neutral",
-        "displayName": "Cool Page",
+        "displayName": "Page",
         "tonalRamp": [
-          "oklch(15% 0.0045 258.32)",
-          "oklch(26% 0.0045 258.32)",
-          "oklch(38% 0.0045 258.32)",
-          "oklch(49% 0.0045 258.32)",
-          "oklch(61% 0.0045 258.32)",
-          "oklch(72% 0.0045 258.32)",
-          "oklch(84% 0.0045 258.32)",
-          "oklch(95% 0.0045 258.32)"
+          "oklch(15% 0.0061 156.63)",
+          "oklch(26% 0.0061 156.63)",
+          "oklch(38% 0.0061 156.63)",
+          "oklch(49% 0.0061 156.63)",
+          "oklch(61% 0.0061 156.63)",
+          "oklch(72% 0.0061 156.63)",
+          "oklch(84% 0.0061 156.63)",
+          "oklch(95% 0.0061 156.63)"
         ]
       },
       "surface": {
         "role": "neutral",
-        "displayName": "White Surface",
+        "displayName": "Surface",
         "tonalRamp": [
-          "oklch(15% 0.0000 0.00)",
-          "oklch(26% 0.0000 0.00)",
-          "oklch(38% 0.0000 0.00)",
-          "oklch(49% 0.0000 0.00)",
-          "oklch(61% 0.0000 0.00)",
-          "oklch(72% 0.0000 0.00)",
-          "oklch(84% 0.0000 0.00)",
-          "oklch(95% 0.0000 0.00)"
+          "oklch(15% 0.0093 159.32)",
+          "oklch(26% 0.0093 159.32)",
+          "oklch(38% 0.0093 159.32)",
+          "oklch(49% 0.0093 159.32)",
+          "oklch(61% 0.0093 159.32)",
+          "oklch(72% 0.0093 159.32)",
+          "oklch(84% 0.0093 159.32)",
+          "oklch(95% 0.0093 159.32)"
         ]
       },
-      "navigation": {
+      "sidebar": {
         "role": "neutral",
-        "displayName": "Navigation Slate",
+        "displayName": "Sidebar",
         "tonalRamp": [
-          "oklch(15% 0.0069 247.90)",
-          "oklch(26% 0.0069 247.90)",
-          "oklch(38% 0.0069 247.90)",
-          "oklch(49% 0.0069 247.90)",
-          "oklch(61% 0.0069 247.90)",
-          "oklch(72% 0.0069 247.90)",
-          "oklch(84% 0.0069 247.90)",
-          "oklch(95% 0.0069 247.90)"
-        ]
-      },
-      "text": {
-        "role": "neutral",
-        "displayName": "Ink Slate",
-        "tonalRamp": [
-          "oklch(15% 0.0322 254.33)",
-          "oklch(26% 0.0322 254.33)",
-          "oklch(38% 0.0322 254.33)",
-          "oklch(49% 0.0322 254.33)",
-          "oklch(61% 0.0322 254.33)",
-          "oklch(72% 0.0322 254.33)",
-          "oklch(84% 0.0322 254.33)",
-          "oklch(95% 0.0322 254.33)"
-        ]
-      },
-      "muted": {
-        "role": "neutral",
-        "displayName": "Muted Slate",
-        "tonalRamp": [
-          "oklch(15% 0.0358 254.48)",
-          "oklch(26% 0.0358 254.48)",
-          "oklch(38% 0.0358 254.48)",
-          "oklch(49% 0.0358 254.48)",
-          "oklch(61% 0.0358 254.48)",
-          "oklch(72% 0.0358 254.48)",
-          "oklch(84% 0.0358 254.48)",
-          "oklch(95% 0.0358 254.48)"
-        ]
-      },
-      "border": {
-        "role": "neutral",
-        "displayName": "Divider Slate",
-        "tonalRamp": [
-          "oklch(15% 0.0133 251.57)",
-          "oklch(26% 0.0133 251.57)",
-          "oklch(38% 0.0133 251.57)",
-          "oklch(49% 0.0133 251.57)",
-          "oklch(61% 0.0133 251.57)",
-          "oklch(72% 0.0133 251.57)",
-          "oklch(84% 0.0133 251.57)",
-          "oklch(95% 0.0133 251.57)"
+          "oklch(15% 0.0083 153.24)",
+          "oklch(26% 0.0083 153.24)",
+          "oklch(38% 0.0083 153.24)",
+          "oklch(49% 0.0083 153.24)",
+          "oklch(61% 0.0083 153.24)",
+          "oklch(72% 0.0083 153.24)",
+          "oklch(84% 0.0083 153.24)",
+          "oklch(95% 0.0083 153.24)"
         ]
       },
       "primary": {
         "role": "primary",
-        "displayName": "Course Green",
+        "displayName": "Primary",
         "tonalRamp": [
-          "oklch(15% 0.0525 171.07)",
-          "oklch(26% 0.0525 171.07)",
-          "oklch(38% 0.0525 171.07)",
-          "oklch(49% 0.0525 171.07)",
-          "oklch(61% 0.0525 171.07)",
-          "oklch(72% 0.0525 171.07)",
-          "oklch(84% 0.0525 171.07)",
-          "oklch(95% 0.0525 171.07)"
-        ]
-      },
-      "selected": {
-        "role": "primary",
-        "displayName": "Pale Green Selection",
-        "tonalRamp": [
-          "oklch(15% 0.0125 156.99)",
-          "oklch(26% 0.0125 156.99)",
-          "oklch(38% 0.0125 156.99)",
-          "oklch(49% 0.0125 156.99)",
-          "oklch(61% 0.0125 156.99)",
-          "oklch(72% 0.0125 156.99)",
-          "oklch(84% 0.0125 156.99)",
-          "oklch(95% 0.0125 156.99)"
+          "oklch(15% 0.0681 135.57)",
+          "oklch(26% 0.0681 135.57)",
+          "oklch(38% 0.0681 135.57)",
+          "oklch(49% 0.0681 135.57)",
+          "oklch(61% 0.0681 135.57)",
+          "oklch(72% 0.0681 135.57)",
+          "oklch(84% 0.0681 135.57)",
+          "oklch(95% 0.0681 135.57)"
         ]
       },
       "primary-hover": {
         "role": "primary",
-        "displayName": "Deep Course Green",
+        "displayName": "Primary Hover",
         "tonalRamp": [
-          "oklch(15% 0.0479 169.49)",
-          "oklch(26% 0.0479 169.49)",
-          "oklch(38% 0.0479 169.49)",
-          "oklch(49% 0.0479 169.49)",
-          "oklch(61% 0.0479 169.49)",
-          "oklch(72% 0.0479 169.49)",
-          "oklch(84% 0.0479 169.49)",
-          "oklch(95% 0.0479 169.49)"
+          "oklch(15% 0.0597 133.48)",
+          "oklch(26% 0.0597 133.48)",
+          "oklch(38% 0.0597 133.48)",
+          "oklch(49% 0.0597 133.48)",
+          "oklch(61% 0.0597 133.48)",
+          "oklch(72% 0.0597 133.48)",
+          "oklch(84% 0.0597 133.48)",
+          "oklch(95% 0.0597 133.48)"
         ]
       },
-      "focus": {
+      "primary-ink": {
         "role": "primary",
-        "displayName": "Focus Green",
+        "displayName": "Primary Ink",
         "tonalRamp": [
-          "oklch(15% 0.0731 170.33)",
-          "oklch(26% 0.0731 170.33)",
-          "oklch(38% 0.0731 170.33)",
-          "oklch(49% 0.0731 170.33)",
-          "oklch(61% 0.0731 170.33)",
-          "oklch(72% 0.0731 170.33)",
-          "oklch(84% 0.0731 170.33)",
-          "oklch(95% 0.0731 170.33)"
+          "oklch(15% 0.0268 140.37)",
+          "oklch(26% 0.0268 140.37)",
+          "oklch(38% 0.0268 140.37)",
+          "oklch(49% 0.0268 140.37)",
+          "oklch(61% 0.0268 140.37)",
+          "oklch(72% 0.0268 140.37)",
+          "oklch(84% 0.0268 140.37)",
+          "oklch(95% 0.0268 140.37)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "tonalRamp": [
+          "oklch(15% 0.0074 132.42)",
+          "oklch(26% 0.0074 132.42)",
+          "oklch(38% 0.0074 132.42)",
+          "oklch(49% 0.0074 132.42)",
+          "oklch(61% 0.0074 132.42)",
+          "oklch(72% 0.0074 132.42)",
+          "oklch(84% 0.0074 132.42)",
+          "oklch(95% 0.0074 132.42)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0215 138.44)",
+          "oklch(26% 0.0215 138.44)",
+          "oklch(38% 0.0215 138.44)",
+          "oklch(49% 0.0215 138.44)",
+          "oklch(61% 0.0215 138.44)",
+          "oklch(72% 0.0215 138.44)",
+          "oklch(84% 0.0215 138.44)",
+          "oklch(95% 0.0215 138.44)"
+        ]
+      },
+      "supporting": {
+        "role": "neutral",
+        "displayName": "Supporting",
+        "tonalRamp": [
+          "oklch(15% 0.0326 131.66)",
+          "oklch(26% 0.0326 131.66)",
+          "oklch(38% 0.0326 131.66)",
+          "oklch(49% 0.0326 131.66)",
+          "oklch(61% 0.0326 131.66)",
+          "oklch(72% 0.0326 131.66)",
+          "oklch(84% 0.0326 131.66)",
+          "oklch(95% 0.0326 131.66)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "tonalRamp": [
+          "oklch(15% 0.0154 145.21)",
+          "oklch(26% 0.0154 145.21)",
+          "oklch(38% 0.0154 145.21)",
+          "oklch(49% 0.0154 145.21)",
+          "oklch(61% 0.0154 145.21)",
+          "oklch(72% 0.0154 145.21)",
+          "oklch(84% 0.0154 145.21)",
+          "oklch(95% 0.0154 145.21)"
+        ]
+      },
+      "interactive-hover": {
+        "role": "neutral",
+        "displayName": "Interactive Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0214 142.35)",
+          "oklch(26% 0.0214 142.35)",
+          "oklch(38% 0.0214 142.35)",
+          "oklch(49% 0.0214 142.35)",
+          "oklch(61% 0.0214 142.35)",
+          "oklch(72% 0.0214 142.35)",
+          "oklch(84% 0.0214 142.35)",
+          "oklch(95% 0.0214 142.35)"
+        ]
+      },
+      "hover-text": {
+        "role": "neutral",
+        "displayName": "Hover Text",
+        "tonalRamp": [
+          "oklch(15% 0.0222 132.54)",
+          "oklch(26% 0.0222 132.54)",
+          "oklch(38% 0.0222 132.54)",
+          "oklch(49% 0.0222 132.54)",
+          "oklch(61% 0.0222 132.54)",
+          "oklch(72% 0.0222 132.54)",
+          "oklch(84% 0.0222 132.54)",
+          "oklch(95% 0.0222 132.54)"
+        ]
+      },
+      "secondary-text": {
+        "role": "neutral",
+        "displayName": "Secondary Text",
+        "tonalRamp": [
+          "oklch(15% 0.0161 130.43)",
+          "oklch(26% 0.0161 130.43)",
+          "oklch(38% 0.0161 130.43)",
+          "oklch(49% 0.0161 130.43)",
+          "oklch(61% 0.0161 130.43)",
+          "oklch(72% 0.0161 130.43)",
+          "oklch(84% 0.0161 130.43)",
+          "oklch(95% 0.0161 130.43)"
+        ]
+      },
+      "quiet-text": {
+        "role": "neutral",
+        "displayName": "Quiet Text",
+        "tonalRamp": [
+          "oklch(15% 0.0277 131.00)",
+          "oklch(26% 0.0277 131.00)",
+          "oklch(38% 0.0277 131.00)",
+          "oklch(49% 0.0277 131.00)",
+          "oklch(61% 0.0277 131.00)",
+          "oklch(72% 0.0277 131.00)",
+          "oklch(84% 0.0277 131.00)",
+          "oklch(95% 0.0277 131.00)"
+        ]
+      },
+      "navigation-text": {
+        "role": "neutral",
+        "displayName": "Navigation Text",
+        "tonalRamp": [
+          "oklch(15% 0.0216 131.52)",
+          "oklch(26% 0.0216 131.52)",
+          "oklch(38% 0.0216 131.52)",
+          "oklch(49% 0.0216 131.52)",
+          "oklch(61% 0.0216 131.52)",
+          "oklch(72% 0.0216 131.52)",
+          "oklch(84% 0.0216 131.52)",
+          "oklch(95% 0.0216 131.52)"
+        ]
+      },
+      "navigation-active": {
+        "role": "primary",
+        "displayName": "Navigation Active",
+        "tonalRamp": [
+          "oklch(15% 0.0319 137.96)",
+          "oklch(26% 0.0319 137.96)",
+          "oklch(38% 0.0319 137.96)",
+          "oklch(49% 0.0319 137.96)",
+          "oklch(61% 0.0319 137.96)",
+          "oklch(72% 0.0319 137.96)",
+          "oklch(84% 0.0319 137.96)",
+          "oklch(95% 0.0319 137.96)"
+        ]
+      },
+      "navigation-current-text": {
+        "role": "primary",
+        "displayName": "Navigation Current Text",
+        "tonalRamp": [
+          "oklch(15% 0.0528 133.83)",
+          "oklch(26% 0.0528 133.83)",
+          "oklch(38% 0.0528 133.83)",
+          "oklch(49% 0.0528 133.83)",
+          "oklch(61% 0.0528 133.83)",
+          "oklch(72% 0.0528 133.83)",
+          "oklch(84% 0.0528 133.83)",
+          "oklch(95% 0.0528 133.83)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link",
+        "tonalRamp": [
+          "oklch(15% 0.0687 131.82)",
+          "oklch(26% 0.0687 131.82)",
+          "oklch(38% 0.0687 131.82)",
+          "oklch(49% 0.0687 131.82)",
+          "oklch(61% 0.0687 131.82)",
+          "oklch(72% 0.0687 131.82)",
+          "oklch(84% 0.0687 131.82)",
+          "oklch(95% 0.0687 131.82)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field",
+        "tonalRamp": [
+          "oklch(15% 0.0132 149.94)",
+          "oklch(26% 0.0132 149.94)",
+          "oklch(38% 0.0132 149.94)",
+          "oklch(49% 0.0132 149.94)",
+          "oklch(61% 0.0132 149.94)",
+          "oklch(72% 0.0132 149.94)",
+          "oklch(84% 0.0132 149.94)",
+          "oklch(95% 0.0132 149.94)"
         ]
       },
       "field-border": {
         "role": "neutral",
-        "displayName": "Field Stroke",
+        "displayName": "Field Border",
         "tonalRamp": [
-          "oklch(15% 0.0227 250.26)",
-          "oklch(26% 0.0227 250.26)",
-          "oklch(38% 0.0227 250.26)",
-          "oklch(49% 0.0227 250.26)",
-          "oklch(61% 0.0227 250.26)",
-          "oklch(72% 0.0227 250.26)",
-          "oklch(84% 0.0227 250.26)",
-          "oklch(95% 0.0227 250.26)"
+          "oklch(15% 0.0355 131.32)",
+          "oklch(26% 0.0355 131.32)",
+          "oklch(38% 0.0355 131.32)",
+          "oklch(49% 0.0355 131.32)",
+          "oklch(61% 0.0355 131.32)",
+          "oklch(72% 0.0355 131.32)",
+          "oklch(84% 0.0355 131.32)",
+          "oklch(95% 0.0355 131.32)"
         ]
       },
-      "secondary-border": {
+      "field-text": {
         "role": "neutral",
-        "displayName": "Secondary Stroke",
+        "displayName": "Field Text",
         "tonalRamp": [
-          "oklch(15% 0.0242 246.11)",
-          "oklch(26% 0.0242 246.11)",
-          "oklch(38% 0.0242 246.11)",
-          "oklch(49% 0.0242 246.11)",
-          "oklch(61% 0.0242 246.11)",
-          "oklch(72% 0.0242 246.11)",
-          "oklch(84% 0.0242 246.11)",
-          "oklch(95% 0.0242 246.11)"
+          "oklch(15% 0.0246 129.90)",
+          "oklch(26% 0.0246 129.90)",
+          "oklch(38% 0.0246 129.90)",
+          "oklch(49% 0.0246 129.90)",
+          "oklch(61% 0.0246 129.90)",
+          "oklch(72% 0.0246 129.90)",
+          "oklch(84% 0.0246 129.90)",
+          "oklch(95% 0.0246 129.90)"
         ]
       },
-      "review": {
+      "search": {
         "role": "neutral",
-        "displayName": "Warm Review",
+        "displayName": "Search",
         "tonalRamp": [
-          "oklch(15% 0.1035 55.44)",
-          "oklch(26% 0.1035 55.44)",
-          "oklch(38% 0.1035 55.44)",
-          "oklch(49% 0.1035 55.44)",
-          "oklch(61% 0.1035 55.44)",
-          "oklch(72% 0.1035 55.44)",
-          "oklch(84% 0.1035 55.44)",
-          "oklch(95% 0.1035 55.44)"
+          "oklch(15% 0.0107 151.25)",
+          "oklch(26% 0.0107 151.25)",
+          "oklch(38% 0.0107 151.25)",
+          "oklch(49% 0.0107 151.25)",
+          "oklch(61% 0.0107 151.25)",
+          "oklch(72% 0.0107 151.25)",
+          "oklch(84% 0.0107 151.25)",
+          "oklch(95% 0.0107 151.25)"
+        ]
+      },
+      "search-border": {
+        "role": "neutral",
+        "displayName": "Search Border",
+        "tonalRamp": [
+          "oklch(15% 0.0282 135.22)",
+          "oklch(26% 0.0282 135.22)",
+          "oklch(38% 0.0282 135.22)",
+          "oklch(49% 0.0282 135.22)",
+          "oklch(61% 0.0282 135.22)",
+          "oklch(72% 0.0282 135.22)",
+          "oklch(84% 0.0282 135.22)",
+          "oklch(95% 0.0282 135.22)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder",
+        "tonalRamp": [
+          "oklch(15% 0.0367 131.55)",
+          "oklch(26% 0.0367 131.55)",
+          "oklch(38% 0.0367 131.55)",
+          "oklch(49% 0.0367 131.55)",
+          "oklch(61% 0.0367 131.55)",
+          "oklch(72% 0.0367 131.55)",
+          "oklch(84% 0.0367 131.55)",
+          "oklch(95% 0.0367 131.55)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0628 152.74)",
+          "oklch(26% 0.0628 152.74)",
+          "oklch(38% 0.0628 152.74)",
+          "oklch(49% 0.0628 152.74)",
+          "oklch(61% 0.0628 152.74)",
+          "oklch(72% 0.0628 152.74)",
+          "oklch(84% 0.0628 152.74)",
+          "oklch(95% 0.0628 152.74)"
+        ]
+      },
+      "search-focus": {
+        "role": "neutral",
+        "displayName": "Search Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0461 138.76)",
+          "oklch(26% 0.0461 138.76)",
+          "oklch(38% 0.0461 138.76)",
+          "oklch(49% 0.0461 138.76)",
+          "oklch(61% 0.0461 138.76)",
+          "oklch(72% 0.0461 138.76)",
+          "oklch(84% 0.0461 138.76)",
+          "oklch(95% 0.0461 138.76)"
+        ]
+      },
+      "count": {
+        "role": "neutral",
+        "displayName": "Count",
+        "tonalRamp": [
+          "oklch(15% 0.0273 134.51)",
+          "oklch(26% 0.0273 134.51)",
+          "oklch(38% 0.0273 134.51)",
+          "oklch(49% 0.0273 134.51)",
+          "oklch(61% 0.0273 134.51)",
+          "oklch(72% 0.0273 134.51)",
+          "oklch(84% 0.0273 134.51)",
+          "oklch(95% 0.0273 134.51)"
+        ]
+      },
+      "count-border": {
+        "role": "neutral",
+        "displayName": "Count Border",
+        "tonalRamp": [
+          "oklch(15% 0.0296 133.84)",
+          "oklch(26% 0.0296 133.84)",
+          "oklch(38% 0.0296 133.84)",
+          "oklch(49% 0.0296 133.84)",
+          "oklch(61% 0.0296 133.84)",
+          "oklch(72% 0.0296 133.84)",
+          "oklch(84% 0.0296 133.84)",
+          "oklch(95% 0.0296 133.84)"
+        ]
+      },
+      "count-text": {
+        "role": "neutral",
+        "displayName": "Count Text",
+        "tonalRamp": [
+          "oklch(15% 0.0442 133.51)",
+          "oklch(26% 0.0442 133.51)",
+          "oklch(38% 0.0442 133.51)",
+          "oklch(49% 0.0442 133.51)",
+          "oklch(61% 0.0442 133.51)",
+          "oklch(72% 0.0442 133.51)",
+          "oklch(84% 0.0442 133.51)",
+          "oklch(95% 0.0442 133.51)"
+        ]
+      },
+      "tab-current": {
+        "role": "primary",
+        "displayName": "Tab Current",
+        "tonalRamp": [
+          "oklch(15% 0.0621 131.91)",
+          "oklch(26% 0.0621 131.91)",
+          "oklch(38% 0.0621 131.91)",
+          "oklch(49% 0.0621 131.91)",
+          "oklch(61% 0.0621 131.91)",
+          "oklch(72% 0.0621 131.91)",
+          "oklch(84% 0.0621 131.91)",
+          "oklch(95% 0.0621 131.91)"
+        ]
+      },
+      "tab-line": {
+        "role": "primary",
+        "displayName": "Tab Line",
+        "tonalRamp": [
+          "oklch(15% 0.0833 132.06)",
+          "oklch(26% 0.0833 132.06)",
+          "oklch(38% 0.0833 132.06)",
+          "oklch(49% 0.0833 132.06)",
+          "oklch(61% 0.0833 132.06)",
+          "oklch(72% 0.0833 132.06)",
+          "oklch(84% 0.0833 132.06)",
+          "oklch(95% 0.0833 132.06)"
+        ]
+      },
+      "lesson-current": {
+        "role": "primary",
+        "displayName": "Lesson Current",
+        "tonalRamp": [
+          "oklch(15% 0.0368 136.00)",
+          "oklch(26% 0.0368 136.00)",
+          "oklch(38% 0.0368 136.00)",
+          "oklch(49% 0.0368 136.00)",
+          "oklch(61% 0.0368 136.00)",
+          "oklch(72% 0.0368 136.00)",
+          "oklch(84% 0.0368 136.00)",
+          "oklch(95% 0.0368 136.00)"
+        ]
+      },
+      "lesson-current-line": {
+        "role": "primary",
+        "displayName": "Lesson Current Line",
+        "tonalRamp": [
+          "oklch(15% 0.0786 130.04)",
+          "oklch(26% 0.0786 130.04)",
+          "oklch(38% 0.0786 130.04)",
+          "oklch(49% 0.0786 130.04)",
+          "oklch(61% 0.0786 130.04)",
+          "oklch(72% 0.0786 130.04)",
+          "oklch(84% 0.0786 130.04)",
+          "oklch(95% 0.0786 130.04)"
+        ]
+      },
+      "lesson-hover": {
+        "role": "neutral",
+        "displayName": "Lesson Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0298 135.38)",
+          "oklch(26% 0.0298 135.38)",
+          "oklch(38% 0.0298 135.38)",
+          "oklch(49% 0.0298 135.38)",
+          "oklch(61% 0.0298 135.38)",
+          "oklch(72% 0.0298 135.38)",
+          "oklch(84% 0.0298 135.38)",
+          "oklch(95% 0.0298 135.38)"
+        ]
+      },
+      "section": {
+        "role": "neutral",
+        "displayName": "Section",
+        "tonalRamp": [
+          "oklch(15% 0.0212 139.43)",
+          "oklch(26% 0.0212 139.43)",
+          "oklch(38% 0.0212 139.43)",
+          "oklch(49% 0.0212 139.43)",
+          "oklch(61% 0.0212 139.43)",
+          "oklch(72% 0.0212 139.43)",
+          "oklch(84% 0.0212 139.43)",
+          "oklch(95% 0.0212 139.43)"
+        ]
+      },
+      "video": {
+        "role": "neutral",
+        "displayName": "Video",
+        "tonalRamp": [
+          "oklch(15% 0.0111 151.11)",
+          "oklch(26% 0.0111 151.11)",
+          "oklch(38% 0.0111 151.11)",
+          "oklch(49% 0.0111 151.11)",
+          "oklch(61% 0.0111 151.11)",
+          "oklch(72% 0.0111 151.11)",
+          "oklch(84% 0.0111 151.11)",
+          "oklch(95% 0.0111 151.11)"
+        ]
+      },
+      "play": {
+        "role": "primary",
+        "displayName": "Play",
+        "tonalRamp": [
+          "oklch(15% 0.0428 130.98)",
+          "oklch(26% 0.0428 130.98)",
+          "oklch(38% 0.0428 130.98)",
+          "oklch(49% 0.0428 130.98)",
+          "oklch(61% 0.0428 130.98)",
+          "oklch(72% 0.0428 130.98)",
+          "oklch(84% 0.0428 130.98)",
+          "oklch(95% 0.0428 130.98)"
+        ]
+      },
+      "play-ink": {
+        "role": "primary",
+        "displayName": "Play Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0495 135.43)",
+          "oklch(26% 0.0495 135.43)",
+          "oklch(38% 0.0495 135.43)",
+          "oklch(49% 0.0495 135.43)",
+          "oklch(61% 0.0495 135.43)",
+          "oklch(72% 0.0495 135.43)",
+          "oklch(84% 0.0495 135.43)",
+          "oklch(95% 0.0495 135.43)"
+        ]
+      },
+      "play-hover": {
+        "role": "primary",
+        "displayName": "Play Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0319 130.59)",
+          "oklch(26% 0.0319 130.59)",
+          "oklch(38% 0.0319 130.59)",
+          "oklch(49% 0.0319 130.59)",
+          "oklch(61% 0.0319 130.59)",
+          "oklch(72% 0.0319 130.59)",
+          "oklch(84% 0.0319 130.59)",
+          "oklch(95% 0.0319 130.59)"
+        ]
+      },
+      "progress-track": {
+        "role": "neutral",
+        "displayName": "Progress Track",
+        "tonalRamp": [
+          "oklch(15% 0.0209 142.38)",
+          "oklch(26% 0.0209 142.38)",
+          "oklch(38% 0.0209 142.38)",
+          "oklch(49% 0.0209 142.38)",
+          "oklch(61% 0.0209 142.38)",
+          "oklch(72% 0.0209 142.38)",
+          "oklch(84% 0.0209 142.38)",
+          "oklch(95% 0.0209 142.38)"
+        ]
+      },
+      "progress-fill": {
+        "role": "primary",
+        "displayName": "Progress Fill",
+        "tonalRamp": [
+          "oklch(15% 0.0728 133.73)",
+          "oklch(26% 0.0728 133.73)",
+          "oklch(38% 0.0728 133.73)",
+          "oklch(49% 0.0728 133.73)",
+          "oklch(61% 0.0728 133.73)",
+          "oklch(72% 0.0728 133.73)",
+          "oklch(84% 0.0728 133.73)",
+          "oklch(95% 0.0728 133.73)"
+        ]
+      },
+      "completed": {
+        "role": "primary",
+        "displayName": "Completed",
+        "tonalRamp": [
+          "oklch(15% 0.0374 137.61)",
+          "oklch(26% 0.0374 137.61)",
+          "oklch(38% 0.0374 137.61)",
+          "oklch(49% 0.0374 137.61)",
+          "oklch(61% 0.0374 137.61)",
+          "oklch(72% 0.0374 137.61)",
+          "oklch(84% 0.0374 137.61)",
+          "oklch(95% 0.0374 137.61)"
+        ]
+      },
+      "completed-text": {
+        "role": "primary",
+        "displayName": "Completed Text",
+        "tonalRamp": [
+          "oklch(15% 0.0703 132.16)",
+          "oklch(26% 0.0703 132.16)",
+          "oklch(38% 0.0703 132.16)",
+          "oklch(49% 0.0703 132.16)",
+          "oklch(61% 0.0703 132.16)",
+          "oklch(72% 0.0703 132.16)",
+          "oklch(84% 0.0703 132.16)",
+          "oklch(95% 0.0703 132.16)"
+        ]
+      },
+      "art": {
+        "role": "neutral",
+        "displayName": "Art",
+        "tonalRamp": [
+          "oklch(15% 0.0281 148.81)",
+          "oklch(26% 0.0281 148.81)",
+          "oklch(38% 0.0281 148.81)",
+          "oklch(49% 0.0281 148.81)",
+          "oklch(61% 0.0281 148.81)",
+          "oklch(72% 0.0281 148.81)",
+          "oklch(84% 0.0281 148.81)",
+          "oklch(95% 0.0281 148.81)"
+        ]
+      },
+      "art-ink": {
+        "role": "neutral",
+        "displayName": "Art Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0686 129.54)",
+          "oklch(26% 0.0686 129.54)",
+          "oklch(38% 0.0686 129.54)",
+          "oklch(49% 0.0686 129.54)",
+          "oklch(61% 0.0686 129.54)",
+          "oklch(72% 0.0686 129.54)",
+          "oklch(84% 0.0686 129.54)",
+          "oklch(95% 0.0686 129.54)"
         ]
       },
       "error": {
         "role": "neutral",
-        "displayName": "Error Red",
+        "displayName": "Error",
         "tonalRamp": [
-          "oklch(15% 0.1227 27.62)",
-          "oklch(26% 0.1227 27.62)",
-          "oklch(38% 0.1227 27.62)",
-          "oklch(49% 0.1227 27.62)",
-          "oklch(61% 0.1227 27.62)",
-          "oklch(72% 0.1227 27.62)",
-          "oklch(84% 0.1227 27.62)",
-          "oklch(95% 0.1227 27.62)"
+          "oklch(15% 0.0284 43.39)",
+          "oklch(26% 0.0284 43.39)",
+          "oklch(38% 0.0284 43.39)",
+          "oklch(49% 0.0284 43.39)",
+          "oklch(61% 0.0284 43.39)",
+          "oklch(72% 0.0284 43.39)",
+          "oklch(84% 0.0284 43.39)",
+          "oklch(95% 0.0284 43.39)"
         ]
       },
-      "notice": {
+      "error-text": {
         "role": "neutral",
-        "displayName": "Notice Green",
+        "displayName": "Error Text",
         "tonalRamp": [
-          "oklch(15% 0.0116 153.67)",
-          "oklch(26% 0.0116 153.67)",
-          "oklch(38% 0.0116 153.67)",
-          "oklch(49% 0.0116 153.67)",
-          "oklch(61% 0.0116 153.67)",
-          "oklch(72% 0.0116 153.67)",
-          "oklch(84% 0.0116 153.67)",
-          "oklch(95% 0.0116 153.67)"
+          "oklch(15% 0.0671 42.02)",
+          "oklch(26% 0.0671 42.02)",
+          "oklch(38% 0.0671 42.02)",
+          "oklch(49% 0.0671 42.02)",
+          "oklch(61% 0.0671 42.02)",
+          "oklch(72% 0.0671 42.02)",
+          "oklch(84% 0.0671 42.02)",
+          "oklch(95% 0.0671 42.02)"
         ]
       },
-      "notice-border": {
+      "error-border": {
         "role": "neutral",
-        "displayName": "Notice Stroke",
+        "displayName": "Error Border",
         "tonalRamp": [
-          "oklch(15% 0.0232 164.38)",
-          "oklch(26% 0.0232 164.38)",
-          "oklch(38% 0.0232 164.38)",
-          "oklch(49% 0.0232 164.38)",
-          "oklch(61% 0.0232 164.38)",
-          "oklch(72% 0.0232 164.38)",
-          "oklch(84% 0.0232 164.38)",
-          "oklch(95% 0.0232 164.38)"
-        ]
-      },
-      "warning": {
-        "role": "neutral",
-        "displayName": "Warning Peach",
-        "tonalRamp": [
-          "oklch(15% 0.0202 58.07)",
-          "oklch(26% 0.0202 58.07)",
-          "oklch(38% 0.0202 58.07)",
-          "oklch(49% 0.0202 58.07)",
-          "oklch(61% 0.0202 58.07)",
-          "oklch(72% 0.0202 58.07)",
-          "oklch(84% 0.0202 58.07)",
-          "oklch(95% 0.0202 58.07)"
-        ]
-      },
-      "warning-border": {
-        "role": "neutral",
-        "displayName": "Warning Stroke",
-        "tonalRamp": [
-          "oklch(15% 0.0397 65.98)",
-          "oklch(26% 0.0397 65.98)",
-          "oklch(38% 0.0397 65.98)",
-          "oklch(49% 0.0397 65.98)",
-          "oklch(61% 0.0397 65.98)",
-          "oklch(72% 0.0397 65.98)",
-          "oklch(84% 0.0397 65.98)",
-          "oklch(95% 0.0397 65.98)"
-        ]
-      },
-      "warning-text": {
-        "role": "neutral",
-        "displayName": "Warning Ink",
-        "tonalRamp": [
-          "oklch(15% 0.0863 53.26)",
-          "oklch(26% 0.0863 53.26)",
-          "oklch(38% 0.0863 53.26)",
-          "oklch(49% 0.0863 53.26)",
-          "oklch(61% 0.0863 53.26)",
-          "oklch(72% 0.0863 53.26)",
-          "oklch(84% 0.0863 53.26)",
-          "oklch(95% 0.0863 53.26)"
+          "oklch(15% 0.0445 43.44)",
+          "oklch(26% 0.0445 43.44)",
+          "oklch(38% 0.0445 43.44)",
+          "oklch(49% 0.0445 43.44)",
+          "oklch(61% 0.0445 43.44)",
+          "oklch(72% 0.0445 43.44)",
+          "oklch(84% 0.0445 43.44)",
+          "oklch(95% 0.0445 43.44)"
         ]
       }
     },
     "typographyMeta": {
       "headline": {
         "displayName": "Headline",
-        "purpose": "Page h1; responsive overrides are recorded in DESIGN.md."
+        "purpose": "Dashboard page titles."
       },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Section h2."
+      "lesson-title": {
+        "displayName": "Lesson Title",
+        "purpose": "Selected lesson title."
       },
-      "subheading": {
-        "displayName": "Subheading",
-        "purpose": "Lesson h3 and resource groups."
+      "course-title": {
+        "displayName": "Course Title",
+        "purpose": "Dashboard course card titles."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Standard interface and course text."
+        "purpose": "Default interface text."
       },
-      "reading": {
-        "displayName": "Reading",
-        "purpose": "Bounded, relaxed lesson explanations."
+      "description": {
+        "displayName": "Description",
+        "purpose": "Lesson overview copy."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Shared buttons."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Form labels."
+        "purpose": "Form labels and compact resources."
       },
-      "small": {
-        "displayName": "Small",
-        "purpose": "Supporting notes and metadata."
+      "eyebrow": {
+        "displayName": "Eyebrow",
+        "purpose": "Existing uppercase contextual labels."
       }
     },
-    "shadows": [],
-    "motion": [],
+    "shadows": [
+      {
+        "name": "card-hover",
+        "value": "0 4px 16px #00000015",
+        "purpose": "Hovered course cards."
+      },
+      {
+        "name": "play",
+        "value": "0 5px 25px #0002",
+        "purpose": "Centered play affordance."
+      },
+      {
+        "name": "menu",
+        "value": "0 8px 24px #0005",
+        "purpose": "Menu overlays."
+      },
+      {
+        "name": "modal",
+        "value": "0 25px 70px #0006",
+        "purpose": "Modal surface."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background 0.15s, color 0.15s",
+        "purpose": "Button hover colors."
+      },
+      {
+        "name": "card-hover",
+        "value": "border-color 0.2s, box-shadow 0.2s",
+        "purpose": "Course card hover."
+      },
+      {
+        "name": "art-hover",
+        "value": "transform 0.25s",
+        "purpose": "Course artwork scales to 1.04 on cover hover."
+      },
+      {
+        "name": "progress",
+        "value": "width 0.2s",
+        "purpose": "WebKit progress fill."
+      },
+      {
+        "name": "curriculum-chevron",
+        "value": "transform 0.15s",
+        "purpose": "Section chevron rotation."
+      },
+      {
+        "name": "video-loading",
+        "value": "video-spin 1s linear infinite",
+        "purpose": "Video loading indicator; reduced motion disables animations."
+      }
+    ],
     "breakpoints": [
       {
-        "name": "compact",
-        "value": "400px"
+        "name": "tiny",
+        "value": "360px"
       },
       {
         "name": "mobile",
-        "value": "800px"
+        "value": "640px"
       },
       {
-        "name": "narrow-desktop",
-        "value": "1150px"
+        "name": "tablet",
+        "value": "850px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
       },
       {
         "name": "wide-desktop",
         "value": "1600px"
+      },
+      {
+        "name": "compact-height",
+        "value": "(min-width: 641px) and (max-height: 800px)"
       }
     ]
   },
@@ -327,114 +797,122 @@
       "name": "Primary action",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Filled course action; same minimum height, weight and hover as the application.",
-      "html": "<button class=\"ds-primary\" type=\"button\">Open first lesson</button>",
-      "css": ".ds-primary{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--dsa-green,#254f42);color:#fff;font-weight:550;font-size:14px;line-height:1.4;padding:11px 17px;border:0;border-radius:5px;min-height:44px;cursor:pointer}.ds-primary:hover{background:#183d31}.ds-primary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-primary:disabled{cursor:default}"
+      "description": "Shared dark LearnPath primary button.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Continue learning</button>",
+      "css": ".ds-btn-primary{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;border:1px solid transparent;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;font-size:12px;font-weight:550;line-height:1.4;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s;background:var(--primary,#98b58a);color:#162014;}.ds-btn-primary:hover:not(:disabled){background:var(--primary-hover,#aec69f);}.ds-btn-primary:focus-visible{outline:2px solid #60886b;outline-offset:4px;}.ds-btn-primary:disabled{cursor:not-allowed;opacity:.5}@media(prefers-reduced-motion:reduce){.ds-btn-primary{transition:none}}"
     },
     {
       "name": "Secondary action",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "Outlined action used for reattempts, video controls and backups.",
-      "html": "<button class=\"ds-secondary\" type=\"button\">Log this reattempt</button>",
-      "css": ".ds-secondary{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid #adbbc8;border-radius:5px;font-size:13px;line-height:1.6;font-weight:550;min-height:39px;padding:7px 12px;cursor:pointer}.ds-secondary:hover{background:var(--dsa-nav,#edf1f5)}.ds-secondary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-secondary:disabled{cursor:default}"
+      "description": "Shared dark LearnPath secondary button.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">Mark complete</button>",
+      "css": ".ds-btn-secondary{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;border:1px solid transparent;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;font-size:12px;font-weight:550;line-height:1.4;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s;background:var(--surface,#1c211e);border-color:var(--border,#303730);color:#dce2d7;}.ds-btn-secondary:hover:not(:disabled){background:#2b342a;color:#e1eadb;}.ds-btn-secondary:focus-visible{outline:2px solid #60886b;outline-offset:4px;}.ds-btn-secondary:disabled{cursor:not-allowed;opacity:.5}@media(prefers-reduced-motion:reduce){.ds-btn-secondary{transition:none}}"
     },
     {
-      "name": "Quiet action",
+      "name": "Ghost action",
       "kind": "button",
-      "refersTo": "button-quiet",
-      "description": "Text-only toolbar action with understated supporting color.",
-      "html": "<button class=\"ds-quiet\" type=\"button\">Back up progress</button>",
-      "css": ".ds-quiet{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;gap:7px;font-size:13px;line-height:1.6;font-weight:400;color:var(--dsa-muted,#526174);padding:5px 0;background:none;border:0;cursor:pointer}.ds-quiet:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-quiet:disabled{cursor:default}"
+      "refersTo": "button-ghost",
+      "description": "Shared dark LearnPath ghost button.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">My learning</button>",
+      "css": ".ds-btn-ghost{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;border:1px solid transparent;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;font-size:12px;font-weight:550;line-height:1.4;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s;background:transparent;color:#a7b19f;}.ds-btn-ghost:hover:not(:disabled){background:#2b342a;color:#e1eadb;}.ds-btn-ghost:focus-visible{outline:2px solid #60886b;outline-offset:4px;}.ds-btn-ghost:disabled{cursor:not-allowed;opacity:.5}@media(prefers-reduced-motion:reduce){.ds-btn-ghost{transition:none}}"
     },
     {
-      "name": "Labelled field",
+      "name": "Completed action",
+      "kind": "button",
+      "refersTo": "button-completed",
+      "description": "Shared dark LearnPath completed button.",
+      "html": "<button class=\"ds-btn-completed\" type=\"button\">Completed</button>",
+      "css": ".ds-btn-completed{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;border:1px solid transparent;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;font-size:12px;font-weight:550;line-height:1.4;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s;background:#2c3a27;color:#b3ce9f;}.ds-btn-completed:focus-visible{outline:2px solid #60886b;outline-offset:4px;}.ds-btn-completed:disabled{cursor:not-allowed;opacity:.5}@media(prefers-reduced-motion:reduce){.ds-btn-completed{transition:none}}"
+    },
+    {
+      "name": "Pattern search",
       "kind": "input",
-      "refersTo": "input",
-      "description": "Standard text field; regular state and inherited focus treatment.",
-      "html": "<label class=\"ds-field\">Submission link (optional)<input class=\"ds-input\" type=\"url\" placeholder=\"https://leetcode.com/submissions/detail/…/\" /></label>",
-      "css": ".ds-field{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:block;font-size:13px;line-height:1.6;font-weight:550;color:var(--dsa-text,#202c3b);max-width:100%}.ds-input{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:6px;font-weight:400;font-size:15px;line-height:1.6;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid #b5c1ce;border-radius:5px;padding:9px 11px}.ds-input:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+      "refersTo": "search",
+      "description": "Dark search treatment used by course and curriculum filters.",
+      "html": "<label class=\"ds-search\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input class=\"ds-search-input\" aria-label=\"Search course content\" placeholder=\"Search lessons\"/></label>",
+      "css": ".ds-search{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;display:flex;align-items:center;gap:8px;border:1px solid #3b4536;border-radius:6px;background:#171c18;padding:8px 11px;font-size:11px;min-width:0}.ds-search svg{color:#9fae92;flex-shrink:0}.ds-search-input{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;width:145px;min-width:0;background:transparent;border:0;outline:none;color:var(--text-main,#e4e7e2);font-size:12px;line-height:1.5}.ds-search-input::placeholder{color:#85927b}.ds-search:focus-within{outline:2px solid #81967b;outline-offset:2px}.ds-search-input:focus-visible{outline:none}"
     },
     {
-      "name": "Course navigation",
+      "name": "Workspace navigation",
       "kind": "nav",
       "refersTo": "navigation",
-      "description": "Main course links show location through fill, weight and aria-current.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Course\"><a class=\"ds-nav-link\" href=\"#start\" aria-current=\"page\">Start here</a><a class=\"ds-nav-link\" href=\"#plan\">90-session plan</a></nav>",
-      "css": ".ds-nav{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--dsa-nav,#edf1f5);padding:0 14px 15px}.ds-nav-link{display:flex;align-items:center;gap:11px;padding:9px 12px;margin:2px 0;border-radius:5px;font-size:15px;line-height:1.6;font-weight:400;color:var(--dsa-muted,#526174);text-decoration:none}.ds-nav-link[aria-current=page]{background:var(--dsa-selected,#e5eee8);color:var(--dsa-green,#254f42);font-weight:650}.ds-nav-link:hover{text-decoration:underline;text-underline-offset:3px}.ds-nav-link:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+      "description": "Original sidebar navigation appearance; mobile uses horizontal links.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace\"><a class=\"ds-nav-item ds-nav-active\" href=\"#learning\" aria-current=\"page\">My learning</a><a class=\"ds-nav-item\" href=\"#practice\">Practice</a><a class=\"ds-nav-item\" href=\"#activity\">Study activity</a></nav>",
+      "css": ".ds-nav{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;background:#191d1a}.ds-nav-item{display:flex;align-items:center;gap:11px;padding:12px 13px;margin:3px 0;border-radius:6px;color:#a9b1a3;font-size:13px;line-height:1.5;text-decoration:none}.ds-nav-active{background:#2c3828;color:#c7ddba;font-weight:600}.ds-nav-item:hover{background:#2b342a;color:#e1eadb}.ds-nav-item:focus-visible{outline:2px solid #60886b;outline-offset:4px;}@media(max-width:640px){.ds-nav{display:flex;justify-content:space-between;gap:4px}.ds-nav-item{margin:0;font-size:12px;padding:10px 9px;white-space:nowrap}}"
     },
     {
-      "name": "Prerequisite link",
+      "name": "Section count",
       "kind": "chip",
-      "refersTo": "prerequisite-chip",
-      "description": "Compact, readable course prerequisite rather than a decorative badge.",
-      "html": "<a class=\"ds-chip\" href=\"#arrays\">Arrays and traversal</a>",
-      "css": ".ds-chip{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-block;font-size:12px;line-height:1.6;padding:3px 8px;background:var(--dsa-nav,#edf1f5);color:var(--dsa-green,#254f42);border-radius:4px;text-decoration:none}.ds-chip:hover{text-decoration:underline;text-underline-offset:3px}.ds-chip:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+      "refersTo": "count",
+      "description": "Compact noninteractive count badge for section headings.",
+      "html": "<span class=\"ds-count\">38</span>",
+      "css": ".ds-count{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;display:inline-grid;place-items:center;background:#2b3426;border:1px solid #3b4535;border-radius:5px;min-width:23px;height:22px;font-size:11px;line-height:1.5;color:#bbcdb0;letter-spacing:0}"
     },
     {
-      "name": "Start action container",
+      "name": "Course card",
       "kind": "card",
-      "refersTo": "start-card",
-      "description": "Bordered start-action treatment with source-shaped copy and action arrangement.",
-      "html": "<section class=\"ds-start\"><div><h2 class=\"ds-start-title\">Continue your course</h2><p class=\"ds-start-copy\">Read the concept, then make your own attempt.</p></div><a class=\"ds-start-link\" href=\"#lesson\">Open lesson</a></section>",
-      "css": ".ds-start{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:flex;align-items:center;gap:25px;padding:25px 28px;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid var(--dsa-border,#d8dfe7);border-left:3px solid var(--dsa-green,#254f42);border-radius:6px}.ds-start>div{flex:1}.ds-start-title{margin:0;font-size:19px;line-height:1.35;letter-spacing:-.45px;font-weight:650}.ds-start-copy{margin:5px 0 0;font-size:14px;line-height:1.6;color:var(--dsa-muted,#526174)}.ds-start-link{display:inline-flex;align-items:center;justify-content:center;background:var(--dsa-green,#254f42);color:#fff;font-size:14px;line-height:1.4;font-weight:550;padding:11px 17px;border-radius:5px;min-height:44px;box-sizing:border-box;text-decoration:none}.ds-start-link:hover{background:#183d31}.ds-start-link:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-start{padding:21px;gap:15px;align-items:flex-start;flex-direction:column}.ds-start-title{font-size:18px}}"
+      "refersTo": "course-card",
+      "description": "Representative original course card body with progress and its normal action.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-body\"><span class=\"ds-card-status\">Not started</span><h3 class=\"ds-card-title\">DSA in C++ · Striver</h3><p class=\"ds-card-copy\">Striver videos, original readings and assigned practice.</p><div class=\"ds-card-progress\"><span>0 lessons completed</span><strong>0%</strong><progress class=\"ds-progress\" value=\"0\" max=\"100\" aria-label=\"Course progress\"></progress></div><button class=\"ds-card-action\" type=\"button\">Start learning <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></button></div></article>",
+      "css": ".ds-card{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;background:var(--surface,#1c211e);color:var(--text-main,#e4e7e2);border:1px solid var(--border,#303730);border-radius:9px;min-width:0;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}.ds-card:hover{border-color:#58694c;box-shadow:0 4px 16px #00000015}.ds-card-body{padding:15px 17px 0;display:flex;flex-direction:column;flex:1}.ds-card-status{font-size:11px;font-weight:500;line-height:1.5;color:#a1ad98}.ds-card-title{margin:5px 0 0;font-size:19px;font-weight:600;line-height:1.5;letter-spacing:-.035em}.ds-card-copy{font-size:12px;line-height:1.5;color:#a1ad98;margin:6px 0 13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.ds-card-progress{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:11px;line-height:1.5;color:#a1ad98;gap:8px;margin-top:auto;margin-bottom:17px}.ds-card-progress strong{font-weight:500;color:#b2cc9e}.ds-progress{display:block;appearance:none;width:100%;height:4px;border:0;border-radius:8px;overflow:hidden;background:#333c32}.ds-progress::-webkit-progress-bar{background:#333c32}.ds-progress::-webkit-progress-value{background:#99b687;border-radius:8px;transition:width .2s}.ds-progress::-moz-progress-bar{background:#99b687}.ds-card-action{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;border:0;border-top:1px solid var(--border,#303730);background:none;padding:13px 0;display:flex;align-items:center;justify-content:space-between;font-size:12px;line-height:1.5;color:#b2cc9e;text-align:left;gap:7px;cursor:pointer}.ds-card-action:hover{color:#dae9cd}.ds-card-action:focus-visible{outline:2px solid #60886b;outline-offset:4px;}@media(prefers-reduced-motion:reduce){.ds-card,.ds-progress::-webkit-progress-value{transition:none}}"
     },
     {
-      "name": "Problem disclosure",
-      "kind": "custom",
-      "refersTo": "problem-row",
-      "description": "Native details component preserves expansion without a framework runtime.",
-      "html": "<details class=\"ds-problem\"><summary class=\"ds-summary\"><span class=\"ds-number\">1</span><span class=\"ds-problem-title\">Two Sum<small class=\"ds-context\">Hash lookup · Core</small></span><span class=\"ds-status\">Not started</span><svg class=\"ds-chevron\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></summary><div class=\"ds-problem-body\">Approach target: explain the lookup invariant before coding.</div></details>",
-      "css": ".ds-problem{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid var(--dsa-border,#d8dfe7);border-radius:5px;margin:9px 0;overflow:hidden}.ds-summary{display:flex;align-items:center;gap:12px;padding:16px;list-style:none;min-height:66px;box-sizing:border-box;cursor:pointer}.ds-summary::-webkit-details-marker{display:none}.ds-number{font-size:12px;font-variant-numeric:tabular-nums;color:var(--dsa-muted,#526174);min-width:31px}.ds-problem-title{flex:1;font-size:14px;font-weight:550;line-height:1.5}.ds-context{display:block;font-size:11px;font-weight:400;color:var(--dsa-muted,#526174);margin-top:3px;line-height:1.5}.ds-status{font-size:11px;line-height:1.6;color:var(--dsa-muted,#526174);white-space:nowrap}.ds-chevron{flex-shrink:0}.ds-problem[open]>.ds-summary>.ds-chevron{transform:rotate(90deg)}.ds-problem-body{border-top:1px solid var(--dsa-border,#d8dfe7);padding:19px 22px;font-size:14px;line-height:1.6}.ds-summary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-summary{padding:14px 12px;gap:9px;flex-wrap:wrap}.ds-problem-title{flex-basis:65%}.ds-status{margin-left:40px;flex:1}.ds-chevron{margin-left:auto}.ds-problem-body{padding:17px}}"
+      "name": "Resource tabs",
+      "kind": "nav",
+      "refersTo": "lesson-tabs",
+      "description": "Visual trigger sample. Application Radix tabs supply selection, keyboard behavior and panels.",
+      "html": "<div class=\"ds-tabs\" aria-label=\"Resource tab appearance\"><button class=\"ds-tab\" type=\"button\" data-state=\"active\">Overview</button><button class=\"ds-tab\" type=\"button\">Reading material</button><button class=\"ds-tab\" type=\"button\">Practice <span class=\"ds-tab-count\">3</span></button></div>",
+      "css": ".ds-tabs{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--border,#303730);margin-bottom:22px;overflow-x:auto;scrollbar-width:thin}.ds-tab{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:0 1px 12px;color:#a1ad98;font-size:12px;line-height:1.5;white-space:nowrap;display:flex;align-items:center;gap:7px;cursor:pointer}.ds-tab[data-state=active]{color:#c5ddb3;border-bottom-color:#98b780;font-weight:600}.ds-tab-count{background:#2b3426;padding:0 5px;border-radius:3px;font-size:9px;color:#bbcdb0}.ds-tab:focus-visible{outline:2px solid #60886b;outline-offset:4px;}@media(max-width:850px){.ds-tabs{gap:17px}.ds-tab{font-size:11px}}@media(max-width:640px){.ds-tabs{gap:22px}}"
     },
     {
-      "name": "Course table",
+      "name": "Video play affordance",
       "kind": "custom",
-      "refersTo": "table",
-      "description": "Flat comparison table with a scrollable wrapper; focus is on the wrapper.",
-      "html": "<div class=\"ds-table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Approach comparison\"><table class=\"ds-table\"><thead><tr><th>Approach</th><th>Time</th></tr></thead><tbody><tr><td>Scan every pair</td><td>O(n²)</td></tr><tr><td>Hash lookup</td><td>O(n)</td></tr></tbody></table></div>",
-      "css": ".ds-table-wrap{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;overflow-x:auto;border:1px solid var(--dsa-border,#d8dfe7);border-radius:5px;margin:14px 0;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b)}.ds-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.6}.ds-table th{background:var(--dsa-nav,#edf1f5);font-size:12px;font-weight:600}.ds-table th,.ds-table td{padding:12px 16px;vertical-align:top;border-bottom:1px solid var(--dsa-border,#d8dfe7);min-width:140px}.ds-table tr:last-child td{border-bottom:0}.ds-table td:first-child{width:38%}.ds-table-wrap:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-table th,.ds-table td{padding:10px 12px;min-width:120px}}"
+      "refersTo": "video-poster",
+      "description": "Original dark player geometry and play control; the panel sample omits the remote creator thumbnail.",
+      "html": "<div class=\"ds-video\"><button class=\"ds-poster\" type=\"button\" aria-label=\"Play lesson\"><span class=\"ds-shade\"></span><span class=\"ds-play\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polygon points=\"6 3 20 12 6 21 6 3\"/></svg></span><span class=\"ds-caption\">Play lesson</span></button></div>",
+      "css": ".ds-video{font-family:\"DM Sans\", system-ui, -apple-system, sans-serif;min-height:200px;aspect-ratio:16/9;position:relative;background:#111612;border-radius:9px;overflow:hidden}.ds-poster{display:block;width:100%;height:100%;position:absolute;inset:0;background:#111612;border:0;padding:0;color:white;cursor:pointer}.ds-shade{position:absolute;inset:0;background:#12201030}.ds-play{display:grid;place-items:center;background:#c9d9bc;width:64px;height:64px;border-radius:50%;color:#25361c;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 5px 25px #0002}.ds-play svg{margin-left:3px}.ds-poster:hover .ds-play{background:#e1edd7;transform:translate(-50%,-50%) scale(1.05)}.ds-caption{position:absolute;left:0;right:0;bottom:18px;font-size:11px;line-height:1.5;letter-spacing:.02em;text-shadow:0 1px 6px black}.ds-poster:focus-visible{outline:2px solid #60886b;outline-offset:4px;}@media(max-width:850px){.ds-play{width:50px;height:50px}}"
     }
   ],
   "narrative": {
-    "northStar": "The Course Workspace",
-    "overview": "LearnPath DSA extends the familiar course-navigation world into a standalone place to read, attempt and revisit C++ patterns. Cool white and slate surfaces, precise system typography and restrained green keep the curriculum legible. Operate mode supports navigation, filtering and progress entry; Read mode gives explanations more line height and a bounded measure.\n\nThe interface is functional and moderately dense. Borders, alignment and clear text labels carry hierarchy. Source links and attempt records belong beside the relevant lesson; decorative imagery and marketing compositions do not belong in this course workspace.",
+    "northStar": "The Native Learning Workspace",
+    "overview": "LearnPath DSA uses the existing LearnPath dark workspace: a course dashboard leads into a video-first player, with the curriculum beside the video and lesson resources below. Charcoal surfaces, pale sage actions and compact DM Sans typography keep the experience familiar and focused on watching, reading the original source and attempting assigned exercises.\n\nThe DSA edition uses the shared application components rather than a separate lesson-page identity. Creator video thumbnails and the existing course artwork provide imagery; source links, short focus notes and ordinary completion controls support the lesson. Progress is local and self-reported. The visual language does not imply verified external submissions.",
     "keyCharacteristics": [
-      "Cool, flat surfaces with quiet green selection and action cues.",
-      "System sans-serif typography with a distinct reading measure.",
-      "Persistent desktop navigation and an explicit mobile course menu.",
-      "Standard controls, visible keyboard focus and text-labelled progress."
+      "Charcoal surfaces with restrained sage selection, links and actions.",
+      "DM Sans typography with compact controls and readable lesson descriptions.",
+      "Video first, persistent desktop curriculum, stacked mobile player.",
+      "Original dashboard cards, source-linked resources and ordinary completion controls."
     ],
     "rules": [
       {
-        "name": "The Meaningful Green Rule",
-        "body": "Use green for navigation state, actions, links and recorded study state; keep surrounding surfaces neutral. Pair progress color with readable status text.",
+        "name": "The Native Player Rule",
+        "body": "Extend the shared LearnPath player and dashboard instead of adding a second visual identity for DSA.",
         "section": "colors"
       },
       {
-        "name": "The Readable Measure Rule",
-        "body": "Keep lesson explanations bounded rather than stretching them to fill wide displays; operate controls can use the wider workspace.",
+        "name": "The Video First Rule",
+        "body": "Keep the lesson video before the supporting focus note, lesson controls and resource tabs.",
         "section": "typography"
       },
       {
-        "name": "The Flat Surface Rule",
-        "body": "Separate course regions with tone, spacing or a border; do not add decorative elevation to ordinary controls and lesson rows.",
+        "name": "The Quiet Depth Rule",
+        "body": "Use tonal surfaces and borders for structure; reserve the existing stronger shadows for menus and modal overlays.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** reuse the system font and frontmatter tokens for new course screens.",
-      "**Do** preserve readable lesson measure, flat dividers and quiet supporting metadata.",
-      "**Do** use a textual status alongside color and keep keyboard focus visible.",
-      "**Do** retain explicit mobile navigation and horizontally scrollable wide tables.",
-      "**Do** show source links and self-reported progress in their relevant lesson context."
+      "**Do** reuse the shared dark LearnPath tokens and components.",
+      "**Do** keep the creator video first and preserve original resource links below it.",
+      "**Do** preserve curriculum selection, source-linked readings and labelled self-reported completion.",
+      "**Do** retain visible keyboard focus, scrollable resource tabs and reduced-motion behavior.",
+      "**Do** use the existing dashboard artwork and creator thumbnails where those components already place them."
     ],
     "donts": [
-      "**Don't** introduce marketing imagery, gradients or celebratory achievement visuals into the course workspace.",
-      "**Don't** turn every section into a metric card or add decorative shadows.",
-      "**Don't** invent a display font or a universal control height absent from the implemented system.",
-      "**Don't** make the green accent a substitute for readable labels or imply externally verified solves.",
-      "**Don't** add decorative motion; preserve the reduced-motion override for transitions and scroll behavior."
+      "**Don't** reintroduce a light DSA shell or separate generated teaching pages.",
+      "**Don't** add friend, cohort or snapshot-comparison interfaces.",
+      "**Don't** invent a new font, decorative gradients or a marketing hero for the course.",
+      "**Don't** present checkmarks as verified LeetCode or GFG submissions.",
+      "**Don't** add AI course construction or unsupported player controls to the visual specification."
     ]
   }
 }
