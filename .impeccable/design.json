@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T01:23:50.926257+00:00",
+  "title": "Design System: LearnPath DSA",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Cool Page",
+        "tonalRamp": [
+          "oklch(15% 0.0045 258.32)",
+          "oklch(26% 0.0045 258.32)",
+          "oklch(38% 0.0045 258.32)",
+          "oklch(49% 0.0045 258.32)",
+          "oklch(61% 0.0045 258.32)",
+          "oklch(72% 0.0045 258.32)",
+          "oklch(84% 0.0045 258.32)",
+          "oklch(95% 0.0045 258.32)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(38% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(72% 0.0000 0.00)",
+          "oklch(84% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "navigation": {
+        "role": "neutral",
+        "displayName": "Navigation Slate",
+        "tonalRamp": [
+          "oklch(15% 0.0069 247.90)",
+          "oklch(26% 0.0069 247.90)",
+          "oklch(38% 0.0069 247.90)",
+          "oklch(49% 0.0069 247.90)",
+          "oklch(61% 0.0069 247.90)",
+          "oklch(72% 0.0069 247.90)",
+          "oklch(84% 0.0069 247.90)",
+          "oklch(95% 0.0069 247.90)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Ink Slate",
+        "tonalRamp": [
+          "oklch(15% 0.0322 254.33)",
+          "oklch(26% 0.0322 254.33)",
+          "oklch(38% 0.0322 254.33)",
+          "oklch(49% 0.0322 254.33)",
+          "oklch(61% 0.0322 254.33)",
+          "oklch(72% 0.0322 254.33)",
+          "oklch(84% 0.0322 254.33)",
+          "oklch(95% 0.0322 254.33)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "tonalRamp": [
+          "oklch(15% 0.0358 254.48)",
+          "oklch(26% 0.0358 254.48)",
+          "oklch(38% 0.0358 254.48)",
+          "oklch(49% 0.0358 254.48)",
+          "oklch(61% 0.0358 254.48)",
+          "oklch(72% 0.0358 254.48)",
+          "oklch(84% 0.0358 254.48)",
+          "oklch(95% 0.0358 254.48)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Divider Slate",
+        "tonalRamp": [
+          "oklch(15% 0.0133 251.57)",
+          "oklch(26% 0.0133 251.57)",
+          "oklch(38% 0.0133 251.57)",
+          "oklch(49% 0.0133 251.57)",
+          "oklch(61% 0.0133 251.57)",
+          "oklch(72% 0.0133 251.57)",
+          "oklch(84% 0.0133 251.57)",
+          "oklch(95% 0.0133 251.57)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Course Green",
+        "tonalRamp": [
+          "oklch(15% 0.0525 171.07)",
+          "oklch(26% 0.0525 171.07)",
+          "oklch(38% 0.0525 171.07)",
+          "oklch(49% 0.0525 171.07)",
+          "oklch(61% 0.0525 171.07)",
+          "oklch(72% 0.0525 171.07)",
+          "oklch(84% 0.0525 171.07)",
+          "oklch(95% 0.0525 171.07)"
+        ]
+      },
+      "selected": {
+        "role": "primary",
+        "displayName": "Pale Green Selection",
+        "tonalRamp": [
+          "oklch(15% 0.0125 156.99)",
+          "oklch(26% 0.0125 156.99)",
+          "oklch(38% 0.0125 156.99)",
+          "oklch(49% 0.0125 156.99)",
+          "oklch(61% 0.0125 156.99)",
+          "oklch(72% 0.0125 156.99)",
+          "oklch(84% 0.0125 156.99)",
+          "oklch(95% 0.0125 156.99)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Deep Course Green",
+        "tonalRamp": [
+          "oklch(15% 0.0479 169.49)",
+          "oklch(26% 0.0479 169.49)",
+          "oklch(38% 0.0479 169.49)",
+          "oklch(49% 0.0479 169.49)",
+          "oklch(61% 0.0479 169.49)",
+          "oklch(72% 0.0479 169.49)",
+          "oklch(84% 0.0479 169.49)",
+          "oklch(95% 0.0479 169.49)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Focus Green",
+        "tonalRamp": [
+          "oklch(15% 0.0731 170.33)",
+          "oklch(26% 0.0731 170.33)",
+          "oklch(38% 0.0731 170.33)",
+          "oklch(49% 0.0731 170.33)",
+          "oklch(61% 0.0731 170.33)",
+          "oklch(72% 0.0731 170.33)",
+          "oklch(84% 0.0731 170.33)",
+          "oklch(95% 0.0731 170.33)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "tonalRamp": [
+          "oklch(15% 0.0227 250.26)",
+          "oklch(26% 0.0227 250.26)",
+          "oklch(38% 0.0227 250.26)",
+          "oklch(49% 0.0227 250.26)",
+          "oklch(61% 0.0227 250.26)",
+          "oklch(72% 0.0227 250.26)",
+          "oklch(84% 0.0227 250.26)",
+          "oklch(95% 0.0227 250.26)"
+        ]
+      },
+      "secondary-border": {
+        "role": "neutral",
+        "displayName": "Secondary Stroke",
+        "tonalRamp": [
+          "oklch(15% 0.0242 246.11)",
+          "oklch(26% 0.0242 246.11)",
+          "oklch(38% 0.0242 246.11)",
+          "oklch(49% 0.0242 246.11)",
+          "oklch(61% 0.0242 246.11)",
+          "oklch(72% 0.0242 246.11)",
+          "oklch(84% 0.0242 246.11)",
+          "oklch(95% 0.0242 246.11)"
+        ]
+      },
+      "review": {
+        "role": "neutral",
+        "displayName": "Warm Review",
+        "tonalRamp": [
+          "oklch(15% 0.1035 55.44)",
+          "oklch(26% 0.1035 55.44)",
+          "oklch(38% 0.1035 55.44)",
+          "oklch(49% 0.1035 55.44)",
+          "oklch(61% 0.1035 55.44)",
+          "oklch(72% 0.1035 55.44)",
+          "oklch(84% 0.1035 55.44)",
+          "oklch(95% 0.1035 55.44)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error Red",
+        "tonalRamp": [
+          "oklch(15% 0.1227 27.62)",
+          "oklch(26% 0.1227 27.62)",
+          "oklch(38% 0.1227 27.62)",
+          "oklch(49% 0.1227 27.62)",
+          "oklch(61% 0.1227 27.62)",
+          "oklch(72% 0.1227 27.62)",
+          "oklch(84% 0.1227 27.62)",
+          "oklch(95% 0.1227 27.62)"
+        ]
+      },
+      "notice": {
+        "role": "neutral",
+        "displayName": "Notice Green",
+        "tonalRamp": [
+          "oklch(15% 0.0116 153.67)",
+          "oklch(26% 0.0116 153.67)",
+          "oklch(38% 0.0116 153.67)",
+          "oklch(49% 0.0116 153.67)",
+          "oklch(61% 0.0116 153.67)",
+          "oklch(72% 0.0116 153.67)",
+          "oklch(84% 0.0116 153.67)",
+          "oklch(95% 0.0116 153.67)"
+        ]
+      },
+      "notice-border": {
+        "role": "neutral",
+        "displayName": "Notice Stroke",
+        "tonalRamp": [
+          "oklch(15% 0.0232 164.38)",
+          "oklch(26% 0.0232 164.38)",
+          "oklch(38% 0.0232 164.38)",
+          "oklch(49% 0.0232 164.38)",
+          "oklch(61% 0.0232 164.38)",
+          "oklch(72% 0.0232 164.38)",
+          "oklch(84% 0.0232 164.38)",
+          "oklch(95% 0.0232 164.38)"
+        ]
+      },
+      "warning": {
+        "role": "neutral",
+        "displayName": "Warning Peach",
+        "tonalRamp": [
+          "oklch(15% 0.0202 58.07)",
+          "oklch(26% 0.0202 58.07)",
+          "oklch(38% 0.0202 58.07)",
+          "oklch(49% 0.0202 58.07)",
+          "oklch(61% 0.0202 58.07)",
+          "oklch(72% 0.0202 58.07)",
+          "oklch(84% 0.0202 58.07)",
+          "oklch(95% 0.0202 58.07)"
+        ]
+      },
+      "warning-border": {
+        "role": "neutral",
+        "displayName": "Warning Stroke",
+        "tonalRamp": [
+          "oklch(15% 0.0397 65.98)",
+          "oklch(26% 0.0397 65.98)",
+          "oklch(38% 0.0397 65.98)",
+          "oklch(49% 0.0397 65.98)",
+          "oklch(61% 0.0397 65.98)",
+          "oklch(72% 0.0397 65.98)",
+          "oklch(84% 0.0397 65.98)",
+          "oklch(95% 0.0397 65.98)"
+        ]
+      },
+      "warning-text": {
+        "role": "neutral",
+        "displayName": "Warning Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0863 53.26)",
+          "oklch(26% 0.0863 53.26)",
+          "oklch(38% 0.0863 53.26)",
+          "oklch(49% 0.0863 53.26)",
+          "oklch(61% 0.0863 53.26)",
+          "oklch(72% 0.0863 53.26)",
+          "oklch(84% 0.0863 53.26)",
+          "oklch(95% 0.0863 53.26)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page h1; responsive overrides are recorded in DESIGN.md."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section h2."
+      },
+      "subheading": {
+        "displayName": "Subheading",
+        "purpose": "Lesson h3 and resource groups."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Standard interface and course text."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "Bounded, relaxed lesson explanations."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Supporting notes and metadata."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "400px"
+      },
+      {
+        "name": "mobile",
+        "value": "800px"
+      },
+      {
+        "name": "narrow-desktop",
+        "value": "1150px"
+      },
+      {
+        "name": "wide-desktop",
+        "value": "1600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled course action; same minimum height, weight and hover as the application.",
+      "html": "<button class=\"ds-primary\" type=\"button\">Open first lesson</button>",
+      "css": ".ds-primary{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--dsa-green,#254f42);color:#fff;font-weight:550;font-size:14px;line-height:1.4;padding:11px 17px;border:0;border-radius:5px;min-height:44px;cursor:pointer}.ds-primary:hover{background:#183d31}.ds-primary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-primary:disabled{cursor:default}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined action used for reattempts, video controls and backups.",
+      "html": "<button class=\"ds-secondary\" type=\"button\">Log this reattempt</button>",
+      "css": ".ds-secondary{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid #adbbc8;border-radius:5px;font-size:13px;line-height:1.6;font-weight:550;min-height:39px;padding:7px 12px;cursor:pointer}.ds-secondary:hover{background:var(--dsa-nav,#edf1f5)}.ds-secondary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-secondary:disabled{cursor:default}"
+    },
+    {
+      "name": "Quiet action",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Text-only toolbar action with understated supporting color.",
+      "html": "<button class=\"ds-quiet\" type=\"button\">Back up progress</button>",
+      "css": ".ds-quiet{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;align-items:center;gap:7px;font-size:13px;line-height:1.6;font-weight:400;color:var(--dsa-muted,#526174);padding:5px 0;background:none;border:0;cursor:pointer}.ds-quiet:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}.ds-quiet:disabled{cursor:default}"
+    },
+    {
+      "name": "Labelled field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard text field; regular state and inherited focus treatment.",
+      "html": "<label class=\"ds-field\">Submission link (optional)<input class=\"ds-input\" type=\"url\" placeholder=\"https://leetcode.com/submissions/detail/…/\" /></label>",
+      "css": ".ds-field{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:block;font-size:13px;line-height:1.6;font-weight:550;color:var(--dsa-text,#202c3b);max-width:100%}.ds-input{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:6px;font-weight:400;font-size:15px;line-height:1.6;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid #b5c1ce;border-radius:5px;padding:9px 11px}.ds-input:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+    },
+    {
+      "name": "Course navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Main course links show location through fill, weight and aria-current.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Course\"><a class=\"ds-nav-link\" href=\"#start\" aria-current=\"page\">Start here</a><a class=\"ds-nav-link\" href=\"#plan\">90-session plan</a></nav>",
+      "css": ".ds-nav{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--dsa-nav,#edf1f5);padding:0 14px 15px}.ds-nav-link{display:flex;align-items:center;gap:11px;padding:9px 12px;margin:2px 0;border-radius:5px;font-size:15px;line-height:1.6;font-weight:400;color:var(--dsa-muted,#526174);text-decoration:none}.ds-nav-link[aria-current=page]{background:var(--dsa-selected,#e5eee8);color:var(--dsa-green,#254f42);font-weight:650}.ds-nav-link:hover{text-decoration:underline;text-underline-offset:3px}.ds-nav-link:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+    },
+    {
+      "name": "Prerequisite link",
+      "kind": "chip",
+      "refersTo": "prerequisite-chip",
+      "description": "Compact, readable course prerequisite rather than a decorative badge.",
+      "html": "<a class=\"ds-chip\" href=\"#arrays\">Arrays and traversal</a>",
+      "css": ".ds-chip{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-block;font-size:12px;line-height:1.6;padding:3px 8px;background:var(--dsa-nav,#edf1f5);color:var(--dsa-green,#254f42);border-radius:4px;text-decoration:none}.ds-chip:hover{text-decoration:underline;text-underline-offset:3px}.ds-chip:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}"
+    },
+    {
+      "name": "Start action container",
+      "kind": "card",
+      "refersTo": "start-card",
+      "description": "Bordered start-action treatment with source-shaped copy and action arrangement.",
+      "html": "<section class=\"ds-start\"><div><h2 class=\"ds-start-title\">Continue your course</h2><p class=\"ds-start-copy\">Read the concept, then make your own attempt.</p></div><a class=\"ds-start-link\" href=\"#lesson\">Open lesson</a></section>",
+      "css": ".ds-start{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:flex;align-items:center;gap:25px;padding:25px 28px;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid var(--dsa-border,#d8dfe7);border-left:3px solid var(--dsa-green,#254f42);border-radius:6px}.ds-start>div{flex:1}.ds-start-title{margin:0;font-size:19px;line-height:1.35;letter-spacing:-.45px;font-weight:650}.ds-start-copy{margin:5px 0 0;font-size:14px;line-height:1.6;color:var(--dsa-muted,#526174)}.ds-start-link{display:inline-flex;align-items:center;justify-content:center;background:var(--dsa-green,#254f42);color:#fff;font-size:14px;line-height:1.4;font-weight:550;padding:11px 17px;border-radius:5px;min-height:44px;box-sizing:border-box;text-decoration:none}.ds-start-link:hover{background:#183d31}.ds-start-link:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-start{padding:21px;gap:15px;align-items:flex-start;flex-direction:column}.ds-start-title{font-size:18px}}"
+    },
+    {
+      "name": "Problem disclosure",
+      "kind": "custom",
+      "refersTo": "problem-row",
+      "description": "Native details component preserves expansion without a framework runtime.",
+      "html": "<details class=\"ds-problem\"><summary class=\"ds-summary\"><span class=\"ds-number\">1</span><span class=\"ds-problem-title\">Two Sum<small class=\"ds-context\">Hash lookup · Core</small></span><span class=\"ds-status\">Not started</span><svg class=\"ds-chevron\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></summary><div class=\"ds-problem-body\">Approach target: explain the lookup invariant before coding.</div></details>",
+      "css": ".ds-problem{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b);border:1px solid var(--dsa-border,#d8dfe7);border-radius:5px;margin:9px 0;overflow:hidden}.ds-summary{display:flex;align-items:center;gap:12px;padding:16px;list-style:none;min-height:66px;box-sizing:border-box;cursor:pointer}.ds-summary::-webkit-details-marker{display:none}.ds-number{font-size:12px;font-variant-numeric:tabular-nums;color:var(--dsa-muted,#526174);min-width:31px}.ds-problem-title{flex:1;font-size:14px;font-weight:550;line-height:1.5}.ds-context{display:block;font-size:11px;font-weight:400;color:var(--dsa-muted,#526174);margin-top:3px;line-height:1.5}.ds-status{font-size:11px;line-height:1.6;color:var(--dsa-muted,#526174);white-space:nowrap}.ds-chevron{flex-shrink:0}.ds-problem[open]>.ds-summary>.ds-chevron{transform:rotate(90deg)}.ds-problem-body{border-top:1px solid var(--dsa-border,#d8dfe7);padding:19px 22px;font-size:14px;line-height:1.6}.ds-summary:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-summary{padding:14px 12px;gap:9px;flex-wrap:wrap}.ds-problem-title{flex-basis:65%}.ds-status{margin-left:40px;flex:1}.ds-chevron{margin-left:auto}.ds-problem-body{padding:17px}}"
+    },
+    {
+      "name": "Course table",
+      "kind": "custom",
+      "refersTo": "table",
+      "description": "Flat comparison table with a scrollable wrapper; focus is on the wrapper.",
+      "html": "<div class=\"ds-table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Approach comparison\"><table class=\"ds-table\"><thead><tr><th>Approach</th><th>Time</th></tr></thead><tbody><tr><td>Scan every pair</td><td>O(n²)</td></tr><tr><td>Hash lookup</td><td>O(n)</td></tr></tbody></table></div>",
+      "css": ".ds-table-wrap{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;overflow-x:auto;border:1px solid var(--dsa-border,#d8dfe7);border-radius:5px;margin:14px 0;background:var(--dsa-surface,#fff);color:var(--dsa-text,#202c3b)}.ds-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.6}.ds-table th{background:var(--dsa-nav,#edf1f5);font-size:12px;font-weight:600}.ds-table th,.ds-table td{padding:12px 16px;vertical-align:top;border-bottom:1px solid var(--dsa-border,#d8dfe7);min-width:140px}.ds-table tr:last-child td{border-bottom:0}.ds-table td:first-child{width:38%}.ds-table-wrap:focus-visible{outline:3px solid var(--dsa-focus,#3a7965);outline-offset:3px;}@media(max-width:800px){.ds-table th,.ds-table td{padding:10px 12px;min-width:120px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Course Workspace",
+    "overview": "LearnPath DSA extends the familiar course-navigation world into a standalone place to read, attempt and revisit C++ patterns. Cool white and slate surfaces, precise system typography and restrained green keep the curriculum legible. Operate mode supports navigation, filtering and progress entry; Read mode gives explanations more line height and a bounded measure.\n\nThe interface is functional and moderately dense. Borders, alignment and clear text labels carry hierarchy. Source links and attempt records belong beside the relevant lesson; decorative imagery and marketing compositions do not belong in this course workspace.",
+    "keyCharacteristics": [
+      "Cool, flat surfaces with quiet green selection and action cues.",
+      "System sans-serif typography with a distinct reading measure.",
+      "Persistent desktop navigation and an explicit mobile course menu.",
+      "Standard controls, visible keyboard focus and text-labelled progress."
+    ],
+    "rules": [
+      {
+        "name": "The Meaningful Green Rule",
+        "body": "Use green for navigation state, actions, links and recorded study state; keep surrounding surfaces neutral. Pair progress color with readable status text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Measure Rule",
+        "body": "Keep lesson explanations bounded rather than stretching them to fill wide displays; operate controls can use the wider workspace.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Separate course regions with tone, spacing or a border; do not add decorative elevation to ordinary controls and lesson rows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reuse the system font and frontmatter tokens for new course screens.",
+      "**Do** preserve readable lesson measure, flat dividers and quiet supporting metadata.",
+      "**Do** use a textual status alongside color and keep keyboard focus visible.",
+      "**Do** retain explicit mobile navigation and horizontally scrollable wide tables.",
+      "**Do** show source links and self-reported progress in their relevant lesson context."
+    ],
+    "donts": [
+      "**Don't** introduce marketing imagery, gradients or celebratory achievement visuals into the course workspace.",
+      "**Don't** turn every section into a metric card or add decorative shadows.",
+      "**Don't** invent a display font or a universal control height absent from the implemented system.",
+      "**Don't** make the green accent a substitute for readable labels or imply externally verified solves.",
+      "**Don't** add decorative motion; preserve the reduced-motion override for transitions and scroll behavior."
+    ]
+  }
+}
