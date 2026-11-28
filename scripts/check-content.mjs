@@ -1,94 +1,25 @@
-import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
-import { createHash } from "node:crypto";
-const c = JSON.parse(
-  readFileSync(new URL("../src/dsa/catalog.json", import.meta.url)),
-);
-const slides = JSON.parse(
-  readFileSync(new URL("../docs/slides-manifest.json", import.meta.url)),
-);
-const videos = JSON.parse(
-  readFileSync(new URL("../docs/video-audit.json", import.meta.url)),
-);
-const ids = new Set(),
-  keys = new Set(),
-  problems = new Map(c.problems.map((p) => [p.id, p]));
-assert.deepEqual(c.levels, ["Beginner", "Intermediate", "Advanced"]);
-for (const m of c.modules) {
-  assert(!ids.has(m.id), `Duplicate pattern ${m.id}`);
-  for (const p of m.prerequisites)
-    assert(ids.has(p), `Prerequisite ${p} must precede ${m.id}`);
-  ids.add(m.id);
-  for (const field of [
-    "concept",
-    "recogniseWhen",
-    "invariant",
-    "complexity",
-    "practiceFocus",
-  ])
-    assert(m[field]?.length > 35, `${m.id} lacks ${field}`);
-  for (const field of ["steps", "trace", "pitfalls", "selfCheck", "readings"])
-    assert(m[field]?.length >= 1, `${m.id} lacks ${field}`);
-  for (const p of m.practice) {
-    assert(problems.has(p.problemId), `${m.id} unknown problem ${p.problemId}`);
-    const k = `${m.id}:${p.problemId}`;
-    assert(!keys.has(k));
-    keys.add(k);
-  }
-  for (const r of m.readings) assert.equal(new URL(r.url).protocol, "https:");
-  for (const v of m.videos) {
-    assert(/^[\w-]{11}$/.test(v.videoId));
-    assert(v.start >= 0);
-    if (v.end) assert(v.end > v.start);
-    const audit = videos.find((x) => x.id === v.videoId);
-    assert(audit?.title && !audit.error, `Unverified video ${v.videoId}`);
-    assert(
-      !/teaser|#shorts/i.test(audit.title),
-      `Teaser is not a lesson: ${audit.title}`,
-    );
-  }
-  for (const s of m.slides) {
-    const ref = slides.find((x) => x.file === s.file);
-    assert(ref);
-    assert(
-      s.startPage >= 1 &&
-        s.endPage >= s.startPage &&
-        s.endPage <= ref.pageCount,
-    );
-  }
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const root=new URL('../',import.meta.url),c=JSON.parse(readFileSync(new URL('src/data/dsa-course.json',root)));
+const sources=JSON.parse(readFileSync(new URL('scripts/source-videos.json',root))),bySource=new Map(sources.videos.map(v=>[v.id,v]));
+const t=c.track,videos=t.playlists.flatMap(p=>p.videos),byId=new Map(videos.map(v=>[v.id,v]));
+assert.equal(t.id,'dsa-striver-a2z');assert.equal(t.projects.length,0);assert.equal(t.streaks.length,0);assert.equal(videos.length,byId.size);
+assert.deepEqual(t.units.flatMap(u=>u.video_ids),c.lessonOrder);
+const lc=new Set(),gfg=new Set(),keys=new Set();
+for(const p of t.playlists){assert.equal(p.channel_name,'take U forward');assert.equal(p.video_count,p.videos.length);}
+for(const u of t.units){
+ assert(/^(Beginner|Intermediate|Advanced) · /.test(u.title));
+ for(const id of u.video_ids){const v=byId.get(id),l=c.lessons[id];assert(v&&l);assert.equal(l.sectionId,u.id);const s=bySource.get(v.youtube_video_id);assert(s);assert.equal(s.creator,'take U forward');assert.equal(v.title,s.title);assert.equal(v.duration_s,s.duration);assert.equal(v.completed,false);assert(l.readings.length);
+  for(const r of l.readings){const url=new URL(r.url);assert.equal(url.protocol,'https:');assert.equal(url.hostname,'www.geeksforgeeks.org');}
+  if(l.clip){assert(l.clip.start>=0&&l.clip.end>l.clip.start&&l.clip.end<=v.duration_s);assert(s.chapters.some(ch=>ch.start_time===l.clip.start));assert(s.chapters.some(ch=>ch.end_time===l.clip.end));}
+  for(const q of l.practiceIds)assert(u.practice_items.some(p=>p.id===q));
+ }
+ for(const p of u.practice_items){assert(!keys.has(p.id));keys.add(p.id);assert.equal(p.completed,false);const url=new URL(p.url);assert.equal(url.protocol,'https:');if(url.hostname==='leetcode.com')lc.add(p.url);else{assert.equal(url.hostname,'www.geeksforgeeks.org');assert(url.pathname.startsWith('/problems/'));gfg.add(p.url);}}
 }
-for (const p of c.problems) {
-  assert.equal(new URL(p.url).hostname, "leetcode.com");
-  assert(/^https:\/\/leetcode\.com\/problems\/[a-z0-9-]+\/$/.test(p.url));
-  assert(p.title.length > 2);
-}
-assert.equal(c.sessions.length, 90);
-const assigned = new Set();
-for (const [i, s] of c.sessions.entries()) {
-  assert.equal(s.number, i + 1);
-  assert(ids.has(s.moduleId));
-  assert.equal(s.minutes, 120);
-  for (const p of s.problemIds) {
-    assert(problems.has(p));
-    assigned.add(p);
-  }
-}
-const core = new Set(c.modules.flatMap((m) => m.core));
-for (const id of core)
-  assert(assigned.has(id), `Core problem ${id} never appears in the plan`);
-assert.equal(core.size, c.counts.coreProblems);
-assert.equal(c.problems.length, c.counts.allProblems);
-assert.equal(ids.size, c.counts.patterns);
-for (const s of slides) {
-  const path = new URL("../public/slides/" + s.file, import.meta.url);
-  assert(existsSync(path));
-  assert.equal(
-    createHash("sha256").update(readFileSync(path)).digest("hex"),
-    s.sha256,
-    `Original slide changed: ${s.file}`,
-  );
-  assert.equal(s.license, "CC BY-NC-SA 4.0");
-}
-console.log(
-  `Content passed: ${ids.size} patterns, ${core.size} core / ${problems.size} unique problems, 90 sessions, ${slides.length} original handouts.`,
-);
+assert.equal(videos.length,c.counts.lessons);assert.equal(t.units.length,c.counts.sections);assert.equal(lc.size,c.counts.uniqueLeetCode);assert.equal(gfg.size,c.counts.gfgPractice);
+const slides=JSON.parse(readFileSync(new URL('docs/slides-manifest.json',root)));
+for(const s of slides){const p=new URL('public/slides/'+s.file,root);assert(existsSync(p));assert.equal(createHash('sha256').update(readFileSync(p)).digest('hex'),s.sha256);}
+for(const bad of ['src/dsa/DsaCourse.tsx','scripts/lesson_notes.py','src/data/ml-readings.json','src/components/PersonalCoursePlayer.tsx','src/components/MLPractice.tsx','learnpath.db','.env'])assert(!existsSync(new URL(bad,root)),`Excluded personal/rejected file exists: ${bad}`);
+assert(!/https?:\/\/[^\s]*:8000|fetch\(/.test(readFileSync(new URL('src/api.ts',root),'utf8')),'Standalone must not call the personal API');
+console.log(`Source course passed: ${videos.length} Striver lessons, ${t.units.length} sections, ${lc.size} unique LeetCode + ${gfg.size} verified public GFG exercises, ${slides.length} original handouts.`);
