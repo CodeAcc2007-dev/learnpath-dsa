@@ -1,251 +1,309 @@
 ---
 name: LearnPath DSA
-description: A focused course workspace for reading, practice and locally recorded progress.
+description: The native dark LearnPath dashboard and video-first course player.
 colors:
-  page: "#f5f7fa"
-  surface: "#fff"
-  navigation: "#edf1f5"
-  text: "#202c3b"
-  muted: "#526174"
-  border: "#d8dfe7"
-  primary: "#254f42"
-  selected: "#e5eee8"
-  primary-hover: "#183d31"
-  focus: "#3a7965"
-  field-border: "#b5c1ce"
-  secondary-border: "#adbbc8"
-  review: "#905221"
-  error: "#983e36"
-  notice: "#edf5ef"
-  notice-border: "#b6c8bf"
-  warning: "#fff1e7"
-  warning-border: "#dbc4ae"
-  warning-text: "#74411d"
+  page: '#141715'
+  surface: '#1c211e'
+  sidebar: '#191d1a'
+  primary: '#98b58a'
+  primary-hover: '#aec69f'
+  primary-ink: '#162014'
+  text: '#e4e7e2'
+  muted: '#a3ada0'
+  supporting: '#a1ad98'
+  border: '#303730'
+  interactive-hover: '#2b342a'
+  hover-text: '#e1eadb'
+  secondary-text: '#dce2d7'
+  quiet-text: '#a7b19f'
+  navigation-text: '#a9b1a3'
+  navigation-active: '#2c3828'
+  navigation-current-text: '#c7ddba'
+  link: '#b2cc9e'
+  field: '#151b16'
+  field-border: '#414c38'
+  field-text: '#e0e9d8'
+  search: '#171c18'
+  search-border: '#3b4536'
+  placeholder: '#85927b'
+  focus: '#60886b'
+  search-focus: '#81967b'
+  count: '#2b3426'
+  count-border: '#3b4535'
+  count-text: '#bbcdb0'
+  tab-current: '#c5ddb3'
+  tab-line: '#98b780'
+  lesson-current: '#2c3926'
+  lesson-current-line: '#a1bc87'
+  lesson-hover: '#263021'
+  section: '#232b21'
+  video: '#111612'
+  play: '#c9d9bc'
+  play-ink: '#25361c'
+  play-hover: '#e1edd7'
+  progress-track: '#333c32'
+  progress-fill: '#99b687'
+  completed: '#2c3a27'
+  completed-text: '#b3ce9f'
+  art: '#29372b'
+  art-ink: '#a0b789'
+  error: '#3b2a23'
+  error-text: '#e6b29e'
+  error-border: '#65483c'
 typography:
   headline:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "clamp(27px, 3.1vw, 38px)"
-    fontWeight: 650
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 34px
+    fontWeight: 600
     lineHeight: 1.2
-    letterSpacing: "-1.1px"
-  title:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "22px"
-    fontWeight: 650
-    lineHeight: 1.35
-    letterSpacing: "-0.45px"
-  subheading:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "17px"
-    fontWeight: 650
-    lineHeight: 1.45
+    letterSpacing: -0.035em
+  lesson-title:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 22px
+    fontWeight: 600
+    lineHeight: 1.4
+    letterSpacing: -0.035em
+  course-title:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 19px
+    fontWeight: 600
+    lineHeight: 1.5
+    letterSpacing: -0.035em
   body:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "15px"
-    fontWeight: 400
-    lineHeight: 1.6
-    letterSpacing: "0"
-  reading:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "16px"
-    fontWeight: 400
-    lineHeight: 1.8
-  label:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "13px"
-    fontWeight: 550
-    lineHeight: 1.6
-  small:
-    fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    fontSize: "12px"
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.5
+  description:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.85
+  control:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 12px
+    fontWeight: 550
+    lineHeight: 1.4
+  label:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.5
+  eyebrow:
+    fontFamily: '"DM Sans", system-ui, -apple-system, sans-serif'
+    fontSize: 10px
+    fontWeight: 600
+    lineHeight: 1.5
+    letterSpacing: 0.13em
 rounded:
-  compact: "4px"
-  control: "5px"
-  callout: "6px"
+  control: 6px
+  count: 3px
+  video-card: 9px
+  progress: 8px
+  panel: 10px
+  focus-note: 5px
+  pill: 50%
 spacing:
-  step-4: "4px"
-  step-8: "8px"
-  step-12: "12px"
-  step-16: "16px"
-  step-24: "24px"
-  step-32: "32px"
-  step-48: "48px"
+  step-4: 4px
+  step-8: 8px
+  step-12: 12px
+  step-16: 16px
+  step-20: 20px
+  step-24: 24px
+  step-28: 28px
+  step-38: 38px
 components:
   button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.surface}"
-    rounded: "{rounded.control}"
-    padding: "11px 17px"
+    backgroundColor: '{colors.primary}'
+    textColor: '{colors.primary-ink}'
+    rounded: '{rounded.control}'
+    padding: 10px 15px
+    typography: '{typography.control}'
   button-primary-hover:
-    backgroundColor: "{colors.primary-hover}"
+    backgroundColor: '{colors.primary-hover}'
   button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.control}"
-    padding: "7px 12px"
+    backgroundColor: '{colors.surface}'
+    textColor: '{colors.secondary-text}'
+    rounded: '{rounded.control}'
+    padding: 10px 15px
+    typography: '{typography.control}'
   button-secondary-hover:
-    backgroundColor: "{colors.navigation}"
-  button-quiet:
-    textColor: "{colors.muted}"
-    padding: "5px 0"
-  input:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.control}"
-    padding: "9px 11px"
+    backgroundColor: '{colors.interactive-hover}'
+    textColor: '{colors.hover-text}'
+  button-ghost:
+    backgroundColor: transparent
+    textColor: '{colors.quiet-text}'
+    rounded: '{rounded.control}'
+    padding: 10px 15px
+    typography: '{typography.control}'
+  button-ghost-hover:
+    backgroundColor: '{colors.interactive-hover}'
+    textColor: '{colors.hover-text}'
+  button-completed:
+    backgroundColor: '{colors.completed}'
+    textColor: '{colors.completed-text}'
+    rounded: '{rounded.control}'
+    padding: 10px 15px
+    typography: '{typography.control}'
+  search:
+    backgroundColor: '{colors.search}'
+    textColor: '{colors.text}'
+    rounded: '{rounded.control}'
+    padding: 8px 11px
   navigation:
-    textColor: "{colors.muted}"
-    rounded: "{rounded.control}"
-    padding: "9px 12px"
+    textColor: '{colors.navigation-text}'
+    rounded: '{rounded.control}'
+    padding: 12px 13px
   navigation-current:
-    backgroundColor: "{colors.selected}"
-    textColor: "{colors.primary}"
-  prerequisite-chip:
-    backgroundColor: "{colors.navigation}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.compact}"
-    padding: "3px 8px"
-  start-card:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.callout}"
-    padding: "25px 28px"
-  problem-row:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.control}"
-  table:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.control}"
+    backgroundColor: '{colors.navigation-active}'
+    textColor: '{colors.navigation-current-text}'
+  count:
+    backgroundColor: '{colors.count}'
+    textColor: '{colors.count-text}'
+    rounded: '{rounded.focus-note}'
+    height: 22px
+  course-card:
+    backgroundColor: '{colors.surface}'
+    textColor: '{colors.text}'
+    rounded: '{rounded.video-card}'
+  lesson-tabs:
+    textColor: '{colors.supporting}'
+    padding: 0 1px 12px
+  video-poster:
+    backgroundColor: '{colors.video}'
+    rounded: '{rounded.video-card}'
+  focus-note:
+    backgroundColor: '{colors.surface}'
+    textColor: '{colors.muted}'
+    rounded: '{rounded.focus-note}'
+    padding: 14px 16px
 ---
 
 # Design System: LearnPath DSA
 
 ## Overview
 
-**Creative North Star: "The Course Workspace"**
+**Creative North Star: "The Native Learning Workspace"**
 
-LearnPath DSA extends the familiar course-navigation world into a standalone place to read, attempt and revisit C++ patterns. Cool white and slate surfaces, precise system typography and restrained green keep the curriculum legible. Operate mode supports navigation, filtering and progress entry; Read mode gives explanations more line height and a bounded measure.
+LearnPath DSA uses the existing LearnPath dark workspace: a course dashboard leads into a video-first player, with the curriculum beside the video and lesson resources below. Charcoal surfaces, pale sage actions and compact DM Sans typography keep the experience familiar and focused on watching, reading the original source and attempting assigned exercises.
 
-The interface is functional and moderately dense. Borders, alignment and clear text labels carry hierarchy. Source links and attempt records belong beside the relevant lesson; decorative imagery and marketing compositions do not belong in this course workspace.
+The DSA edition uses the shared application components rather than a separate lesson-page identity. Creator video thumbnails and the existing course artwork provide imagery; source links, short focus notes and ordinary completion controls support the lesson. Progress is local and self-reported. The visual language does not imply verified external submissions.
 
 **Key Characteristics:**
-- Cool, flat surfaces with quiet green selection and action cues.
-- System sans-serif typography with a distinct reading measure.
-- Persistent desktop navigation and an explicit mobile course menu.
-- Standard controls, visible keyboard focus and text-labelled progress.
+- Charcoal surfaces with restrained sage selection, links and actions.
+- DM Sans typography with compact controls and readable lesson descriptions.
+- Video first, persistent desktop curriculum, stacked mobile player.
+- Original dashboard cards, source-linked resources and ordinary completion controls.
 
-Evidence: `src/dsa/dsa.css` defines the values below; `src/dsa/DsaCourse.tsx` supplies their actual navigation, lesson, form and disclosure usage; `src/reset.css` supplies the minimum page width. `PRODUCT.md` defines the standalone course context. This is a source-based capture, not a claim of browser or physical-device verification.
+Evidence: current `PRODUCT.md` and `README.md` establish the DSA-only native-player direction. Values come from `src/index.css`, including its final default-dark overrides; implemented usage comes from `src/App.tsx`, `src/components/UdemyCoursePlayer.tsx`, `src/components/VideoPlayerFacade.tsx` and their shared dashboard/resource components. The font is imported by CSS; availability of the remote font was not tested in this documentation pass. This is a source capture, not browser or physical-device acceptance.
 
 ## Colors
 
-The palette pairs cool slate neutrals with one dark green accent; warm tones are reserved for review and validation feedback. Frontmatter owns exact color values. Sidecar tonal strips are synthesized preview metadata; use the listed palette primitives for implementation.
+Charcoal and green-tinted dark neutrals support a pale sage accent. Frontmatter holds the effective values after the default-dark cascade, not the earlier light base declarations. Sidecar tonal ramps are synthesized preview metadata, not an application palette replacement.
 
 ### Primary
 
-- **Course Green** (`primary`): primary actions, inline links, independent-attempt status and studied-pattern dots.
-- **Deep Course Green** (`primary-hover`): primary-action hover.
-- **Pale Green Selection** (`selected`): current navigation and explanation blockquotes.
-- **Focus Green** (`focus`): visible keyboard outline and upload focus-within.
+- **Sage Action** (`primary`, `primary-hover`): filled actions and their hover state, paired with dark action ink.
+- **Sage Link** (`link`): resource links, course calls to action and progress numerals.
+- **Current State** (`navigation-active`, `navigation-current-text`, `lesson-current`, `lesson-current-line`, `tab-current`, `tab-line`): related green treatments for the actual navigation, curriculum and tab components.
+- **Completion Sage** (`completed`, `completed-text`, `progress-fill`): ordinary recorded completion and progress bars.
 
 ### Neutral
 
-- **Cool Page** (`page`): workspace background.
-- **White Surface** (`surface`): toolbar, controls, problem disclosures and tables.
-- **Navigation Slate** (`navigation`): sidebar, table headings, filters and quiet callouts.
-- **Ink Slate** (`text`): headings and primary content.
-- **Muted Slate** (`muted`): supporting descriptions, metadata and secondary navigation.
-- **Divider Slate** (`border`): section rules, containers and table rows.
-- **Field Stroke** (`field-border`) and **Secondary Stroke** (`secondary-border`): editable fields and outlined actions respectively.
+- **Deep Workspace** (`page`) and **Sidebar Charcoal** (`sidebar`): page and application navigation.
+- **Raised Charcoal** (`surface`): cards, player header, curriculum and modal surfaces.
+- **Section Charcoal** (`section`) and **Video Black** (`video`): curriculum toggles, transcript and player frame.
+- **Soft Ink** (`text`), **Muted Sage Gray** (`muted`) and **Supporting Sage Gray** (`supporting`): primary text, token-based supporting text and the explicit supporting-text overrides respectively.
+- **Structural Stroke** (`border`): dividers and containers; fields and search use their separately captured strokes.
 
-Warm Review (`review`) marks helped/revisit outcomes. Error Red (`error`) labels invalid submission input. Notice Green (`notice`, `notice-border`) supports status feedback. Warning Peach (`warning`, `warning-border`, `warning-text`) supports storage alerts. These are semantic feedback colors, not additional brand accents.
+Search and editable fields retain their own dark surfaces, placeholder treatment and focus colors. Warm error tokens support actionable errors. The DSA card uses the green artwork treatment; the shared artwork component also retains clay and sand variants, which do not define a new DSA palette.
 
-**The Meaningful Green Rule.** Use green for navigation state, actions, links and recorded study state; keep surrounding surfaces neutral. Pair progress color with readable status text.
+**The Native Player Rule.** Extend the shared LearnPath player and dashboard instead of adding a second visual identity for DSA.
 
 ## Typography
 
-**Body and heading font:** the platform system sans-serif stack in frontmatter. No webfont, separate display face or distinct monospace family is installed for this interface. Icons use Lucide; they do not replace textual field or progress labels.
-
-**Character:** practical and readable, with moderately tight headings and relaxed explanation text. The hierarchy comes from size, weight, measure and spacing.
+**Font:** DM Sans, then system-ui, -apple-system and sans-serif. The CSS imports weights 400, 450, 500, 550, 600, 650 and 700. Do not replace this with the previous standalone system-only stack. There is no separate display or monospace font in the shared course interface.
 
 ### Hierarchy
 
-- **Headline:** page h1; the fluid frontmatter size is capped at 24ch. At widths up to 800px it becomes 30px with −0.7px tracking; up to 400px it becomes 27px.
-- **Title:** section h2; the start-action card uses a smaller local title (19px, then 18px on mobile).
-- **Subheading:** h3 for lesson subsections and resource groups.
-- **Body:** navigation-adjacent interface text and standard content. Problem bodies and resource descriptions commonly use 14px.
-- **Reading:** concept and explanatory passages; maximum width 74ch, line height 1.8. At widths up to 800px the reading size becomes 15px.
-- **Label / Small:** form labels, metadata, source notes and progress summaries. Progress numerals use tabular figures where alignment matters.
+- **Headline:** dashboard h1 uses the frontmatter role; it becomes 29px at 850px and 28px at 640px.
+- **Lesson title:** 22px with line height 1.4, becoming 20px at 1100px and 21px at 640px. The player header course title is a separate compact 17px, then 15px at 850px.
+- **Course title:** cards use 19px after the readability override, becoming 21px at 640px. Generic h2 remains 21px/1.3; generic h3 is 16px.
+- **Body / Description:** body is 14px/1.5, becoming 13px at 640px. Lesson descriptions are 14px/1.85 after the readability override. Resource descriptions are 12px and resource links are 13px.
+- **Control / Label:** buttons use 12px, weight 550 and line height 1.4. Fields use 12px, while curriculum lesson titles are 12px/1.65 and their metadata is 10px.
+- **Eyebrow:** uppercase contextual labels use the captured tracking, with local 8px player-header and 9px lesson-heading variants. These are part of the incumbent UI; preserve their specific contexts rather than inventing additional labels.
 
-**The Readable Measure Rule.** Keep lesson explanations bounded rather than stretching them to fill wide displays; operate controls can use the wider workspace.
+**The Video First Rule.** Keep the lesson video before the supporting focus note, lesson controls and resource tabs.
 
 ## Layout
 
-Desktop uses a fixed left sidebar (278px) with independently scrollable course groups. The workspace offsets by the same width. Its toolbar has a minimum height of 70px; the main area is centered, full width and capped at 1120px, with padding of 43px 48px 64px. Sections use top borders, 29px top padding and 32px top margin. The spacing primitives are frequently reused steps, not an exclusive grid: component-specific values such as 9px, 17px and 22px are present in source.
+Dashboard uses a two-column shell with a 218px sticky full-height sidebar. Main pages are centered, capped at 1400px and padded 36px 38px 24px; the topbar is 65px tall. Dashboard top content pairs the continue card and study activity; course cards use three columns and 20px gaps. The DSA edition supplies one catalog course without changing those shared layouts.
 
-At widths up to 1150px the sidebar/offset becomes 246px, main padding becomes 34px 30px 48px, library filters become two columns and toolbar action text hides while accessible names remain. At widths up to 800px a sticky 60px header exposes the explicit menu button. The opened fixed navigation fills the viewport below it; the content offset disappears. Main padding becomes 30px 24px 45px; reading and forms stack, while wide tables retain horizontal scrolling. At widths up to 400px the main side padding becomes 18px. The reset preserves a 320px minimum body width.
+The player removes the application sidebar and uses its own header. Its centered layout caps at 1560px, with 28px padding/gap and a flexible lesson column plus 340px curriculum. The curriculum is sticky at 20px, scrolls internally and has maximum height calc(100vh - 40px). The video is 16:9 with a 200px minimum height. Tabs below it scroll horizontally when needed.
 
-At widths of 1600px and above, main top padding becomes 52px and toolbar side padding becomes 52px. Keep the layout driven by available reading and control space; the breakpoint values are captured in the sidecar.
+At 1100px, dashboard sidebar becomes 190px and player curriculum becomes 290px with 20px padding/gap. At 850px, sidebar becomes 170px, course cards use two columns, dashboard top content stacks and player curriculum becomes 270px with 17px padding/gap. At 640px, dashboard navigation becomes a horizontal row above content, secondary sidebar regions hide, and course cards use one column. The player stacks its lesson column before the curriculum, uses 16px padding and 22px gap; curriculum becomes relative with a 600px maximum height. Its header uses a compact grid. At 360px navigation text/padding tightens further. Minimum body width is 320px.
+
+The 1600px enhancement and compact-height sidebar adjustment are recorded in sidecar breakpoint metadata. Spacing primitives are recurring source values, not an exclusive scale; keep component-specific values where the shared CSS establishes them.
 
 ## Elevation & Depth
 
-The implemented course interface has no box shadows. White, slate and selected-green surfaces, thin borders and section rules establish depth. Mobile navigation uses fixed positioning and stacking order, not a floating shadow. Preserve the flat hierarchy when extending the workspace.
+Dark surfaces, outlines and spacing establish most structure. Cards gain a small shadow and a brighter border on hover. The play affordance has a restrained local shadow; menus and dialogs have stronger shadows because they overlay content. Do not restore the previous white workspace's no-shadow rule.
 
-**The Flat Surface Rule.** Separate course regions with tone, spacing or a border; do not add decorative elevation to ordinary controls and lesson rows.
+### Shadow Vocabulary
+
+- **Card hover:** `0 4px 16px #00000015`.
+- **Play affordance:** `0 5px 25px #0002`.
+- **Menu overlay:** `0 8px 24px #0005`.
+- **Modal overlay:** `0 25px 70px #0006`.
+
+**The Quiet Depth Rule.** Use tonal surfaces and borders for structure; reserve the existing stronger shadows for menus and modal overlays.
 
 ## Shapes
 
-Most fields, buttons, problem disclosures and table wrappers use gently rounded control corners. Compact navigation links and prerequisite chips use the smaller radius; start-action and empty-state containers use the larger one. Exact radius primitives live in frontmatter. Borders are generally 1px; the start card and explanation blockquote carry a 3px green left rule. Study dots remain circular. Tables and problem bodies clip to their containing shape; source videos retain a 16:9 aspect ratio.
+Controls use 6px corners; course cards, video frames and curriculum containers use 9px. Count badges have contextual 3px tab-count or 5px section-count corners; navigation counts use 4px. Panels use 10px corners, progress bars 8px, and the DSA focus note 5px with a 3px primary left stroke. Circular play and check icons retain their existing silhouettes. Course artwork clips into the card cover's top corners. The system uses ordinary thin borders, not oversized pills or decorative geometry around lesson text.
 
 ## Components
 
 ### Buttons
 
-Primary actions use green with white text, weight 550, 14px text, a 9px icon gap, minimum height 44px and line height 1.4. Hover deepens the green. Secondary actions use a white surface, visible stroke, weight 550, 13px text, an 8px gap and minimum height 39px; hover uses navigation slate. Quiet toolbar actions use muted 13px text with a 7px gap and no filled container. Controls inherit the system font. Button disabled state changes the pointer cursor to default; source does not supply opacity or a separate disabled palette.
+Primary, secondary and ghost actions share the frontmatter padding and 6px shape. Primary is sage with dark ink and a lighter sage hover; secondary is a dark surface with border; ghost is transparent with quiet sage text. Secondary and ghost hover use the shared dark hover fill and bright text. Completed actions use the captured completion colors. The continue-card light action uses its incumbent pale-sage fill (#b6cba7), dark ink (#1e2d18) and lighter hover (#cee0c1).
 
-All focus-visible elements receive a 3px focus-green outline with 3px offset. Upload labels use the same treatment through focus-within. There is no animated hover transform or general transition token in the source.
-
-### Chips
-
-Prerequisite links use navigation slate, green link text, 12px type and compact corners. Their regular link hover adds an underline offset by 3px. They are navigation links rather than invented badges or achievement markers.
-
-### Cards / Containers
-
-The start-action container has a white surface, thin border and green left rule. It lays out copy beside a primary action on desktop and stacks at mobile width. The quieter lesson callout uses navigation slate with a thin border. Ordinary sections use dividers instead of becoming a grid of cards.
+Buttons transition background/color over 0.15s. Disabled controls use opacity 0.5 and a not-allowed cursor. General focus-visible is a 2px outline with 4px offset. Do not invent a universal minimum button height: source derives size from type, padding and context.
 
 ### Inputs / Fields
 
-Inputs, selects and textareas use white, ink text, a field stroke and the common control radius. Padding is in frontmatter; textareas allow vertical resizing and have a 90px minimum height. Form labels are block elements with a 6px label-to-field gap. Native checkboxes are 17px square with the green accent. Search in the toolbar deliberately drops the field border and has narrower padding. Invalid submission URLs receive readable error text and `aria-invalid`; do not imply a red field border that source does not implement.
+Fields are dark, bordered and rounded with padding 10px 12px. Labels form vertical groups with 7px gaps; textareas resize vertically and have a 75px minimum height. Search uses a separately styled flex container with 8px 11px padding, icon, border and a transparent input. Search focus-within uses a 2px outline with 2px offset; its input suppresses the inner outline. Native checkboxes retain the source sage accent.
 
 ### Navigation
 
-Main navigation rows pair 18px icons with 15px labels and an 11px gap. Current-page links use pale-green fill, green text and weight 650, with `aria-current="page"`. Main row padding is in frontmatter. Pattern links use 13px text, smaller corners and a study-state dot. Level groups are native disclosures. On mobile the menu is explicitly toggled, presents navigation below the header and closes when the route changes. Links retain their regular underline hover; there is no source-defined hover-fill animation.
+Dashboard navigation uses compact 13px links with 11px icon gaps and current-page fill/weight. Mobile places those links in a horizontal row and hides icons at 640px. The player curriculum uses collapsible section controls, a current-lesson green fill and 3px left stroke, separate completion controls, and readable title/duration metadata. Selection and completion remain separate operations.
 
-### Problem disclosures
+### Tabs and count badges
 
-Native details/summary rows combine the problem identifier, title, approach context and text status. Summary height is at least 66px on desktop with 16px padding. Opening a row rotates its chevron 90 degrees and reveals the bordered form body. On mobile summary contents wrap and body padding becomes 17px. Progress and session completion remain separate labelled controls; visual state must not suggest verified LeetCode results.
+Resource tabs have a bottom divider, text labels and a 2px underline on the active trigger. The player uses Overview, Reading material, Transcript, Practice and Playlists as implemented. Count badges provide compact contextual totals. Radix supplies tab keyboard and ARIA behavior in `src/components/ui/tabs.tsx`; sidecar snippets illustrate appearance without reproducing the framework runtime.
 
-### Tables and notices
+### Cards and progress
 
-Tables use white bodies, slate headings, thin row rules and a scrollable rounded wrapper. Cells use 12px 16px padding on desktop and 10px 12px on mobile. Notices use green-tinted feedback surfaces; storage alerts use peach and include a textual action. Meaning is carried by text and semantic status/alert roles.
+Course cards combine the existing SVG artwork, status, course title, metadata, slim progress and a text action. Their bodies use 15px 17px 0 padding by default. Hover changes border/shadow; artwork scales 1.04 on cover hover over 0.25s. Ordinary progress is 5px high, with 4px variants in cards and curriculum. Its neutral track and sage fill are explicitly styled for WebKit and Firefox.
+
+### Video and source resources
+
+The poster uses the creator thumbnail contained in a dark 16:9 frame, a subtle shade, a centered circular play affordance and caption. Activating it replaces the poster with the YouTube player. Loading/error status and Retry video/Open on YouTube actions remain available. Suggested focus appears below the player in the original surface language; its checkbox chooses suggested segments or the full video. Reading rows use icons, original source links and publisher metadata. Practice uses ordinary completion checks; no generated lesson article or shared-progress comparison is introduced.
+
+Motion is limited to state feedback: button colors, card border/shadow, artwork/play hover, progress fill, curriculum chevron and loading indicators. Reduced motion disables animations, transitions and animated scrolling globally.
 
 ## Do's and Don'ts
 
 ### Do:
-
-- **Do** reuse the system font and frontmatter tokens for new course screens.
-- **Do** preserve readable lesson measure, flat dividers and quiet supporting metadata.
-- **Do** use a textual status alongside color and keep keyboard focus visible.
-- **Do** retain explicit mobile navigation and horizontally scrollable wide tables.
-- **Do** show source links and self-reported progress in their relevant lesson context.
+- **Do** reuse the shared dark LearnPath tokens and components.
+- **Do** keep the creator video first and preserve original resource links below it.
+- **Do** preserve curriculum selection, source-linked readings and labelled self-reported completion.
+- **Do** retain visible keyboard focus, scrollable resource tabs and reduced-motion behavior.
+- **Do** use the existing dashboard artwork and creator thumbnails where those components already place them.
 
 ### Don't:
-
-- **Don't** introduce marketing imagery, gradients or celebratory achievement visuals into the course workspace.
-- **Don't** turn every section into a metric card or add decorative shadows.
-- **Don't** invent a display font or a universal control height absent from the implemented system.
-- **Don't** make the green accent a substitute for readable labels or imply externally verified solves.
-- **Don't** add decorative motion; preserve the reduced-motion override for transitions and scroll behavior.
+- **Don't** reintroduce a light DSA shell or separate generated teaching pages.
+- **Don't** add friend, cohort or snapshot-comparison interfaces.
+- **Don't** invent a new font, decorative gradients or a marketing hero for the course.
+- **Don't** present checkmarks as verified LeetCode or GFG submissions.
+- **Don't** add AI course construction or unsupported player controls to the visual specification.

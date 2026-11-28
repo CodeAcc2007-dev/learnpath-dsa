@@ -1,12 +1,12 @@
-# LearnPath DSA
+# LearnPath DSA — Striver video course
 
-A standalone C++ DSA course for learning together: **37 patterns, 104 unique core LeetCode problems, 41 optional additions and a 90-session plan**. Organised into Beginner, Intermediate and Advanced. No backend, database, API key or AI subscription is required.
+The same **dark, video-first LearnPath player**, packaged with DSA only. Watch Striver, open the matching GeeksforGeeks readings, then solve the assigned LeetCode or public GFG exercises. There is no generated teaching article, AI service, friend page or shared-progress feature.
 
-Each pattern connects a concept explanation, invariant, small trace, selected CS101 handout pages, focused readings/videos and LeetCode practice. Repeated problems have separate approach targets. Studied concepts, logged sessions and independent solves are different records.
+The selected path has **113 lessons, 38 sections, 118 unique LeetCode problems and 7 public GFG exercises**, organised as Beginner, Intermediate and Advanced. All videos are by **Striver / take U forward**, from his official A2Z, recursion, trie and bit-manipulation playlists. Full original playlists remain linked in the player.
 
-## Run it
+## Run
 
-Install [Node.js](https://nodejs.org/) **22.12 or newer** (Node 22 LTS is tested), and Git. In a terminal:
+Install [Node.js](https://nodejs.org/) 22.12 or newer (Node 22 tested), then:
 
 ```bash
 git clone https://github.com/CodeAcc2007-dev/learnpath-dsa.git
@@ -15,65 +15,43 @@ npm ci
 npm start
 ```
 
-Open **http://127.0.0.1:5174/#dsa**. Keep the terminal running. Press Ctrl+C to stop it. If port 5174 is occupied, stop the other copy or use `npm start -- --port 5175` and open that port. Different ports have separate browser progress: export a backup before moving.
+Open **http://127.0.0.1:5174/**. Keep the terminal running; Ctrl+C stops it. If that port is occupied, use `npm start -- --port 5175` and open the printed URL. You can also download the GitHub ZIP, extract it, then run `npm ci` and `npm start` in the folder containing `package.json`.
 
-From a downloaded ZIP, extract it, open a terminal in the folder containing `package.json`, then run `npm ci` and `npm start`. Node is the only application runtime; Python is only needed if editing/rebuilding curriculum source.
+No Python, backend, database, API key or account connection is needed to run the app. Progress stays in this browser profile and origin; clearing browser data or changing ports/computers starts a separate record. Each person runs their own copy and coordinates independently. LeetCode and GFG accounts remain on those sites.
 
-For a local production build:
+## Use the course
+
+Open **DSA in C++ · Striver** from My learning. The video comes first, with the familiar LearnPath curriculum alongside it. Below it:
+
+- **Overview:** the original lesson link, current section and short source-based focus note where helpful.
+- **Reading material:** the exact GFG articles, optional CS101 handout pages and the study sequence.
+- **Practice:** questions assigned to the selected lecture, with direct links and the normal completion checkbox.
+- **Playlists:** the original Striver source playlists.
+
+Suggested segments use verified creator chapter boundaries. For your C++ refresher, the default suggestion is **51:31–81:34**, functions and reference/value parameters. STL vectors use **10:04–30:26**. Priority queues use **35:57–38:50** of that same STL video. Uncheck **Use suggested segment** to watch the full video. Other focus notes name the relevant concept without inventing timestamps. You decide what to skip.
+
+The priority-queue segment teaches the C++ interface; the linked GFG heap article covers representation and heap operations. It is not presented as a separate Striver heapify lecture.
+
+The [study sequence](public/course/study-plan.md) lists every lecture and question link. Use roughly two hours per session: retrieval, the video or suggested part, an independent attempt and a short review. Add a revision session after each six lessons, and split longer work. The first month is for foundations; completing the whole selected path can take three to five months depending on prior knowledge and skipped refreshers. This is not a promise to master every algorithm in one month.
+
+GFG exercises included here were checked as public standalone problems without a paid-course dependency. GFG requires a free sign-in to Compile & Run or Submit. Premium author-solution features may differ. LeetCode is the judge for its questions; checkmarks in LearnPath are self-reported.
+
+## Sources and maintenance
+
+The [GFG guide](https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/) supplies the reading references. Explanations and C++ examples stay on the original authors' pages; they are not copied into the app. Video titles, creators, durations and assigned chapters come from official YouTube metadata. See [source audit](docs/SOURCES.md) and [verification](docs/VERIFICATION.md).
 
 ```bash
+npm run check
 npm run build
 npm run preview
 ```
 
-Use the preview URL printed by Vite. Opening `dist/index.html` directly as a file is not supported. Deploy the contents of `dist/` to any ordinary static host; hash routing and relative asset paths support subdirectories. No server-side functions are needed. Hosting is separate from the local start instructions.
+`check` runs source/assignment integrity checks, progress tests, lint and the production build. `preview` serves the built app on the URL printed in the terminal. Opening `dist/index.html` directly is unsupported. A static host can serve `dist/`; no server functions are needed.
 
-## Start studying
+To rebuild the curated catalog after editing source mappings, use Python 3 with `python scripts/build_video_course.py`, then `npm run check`. The authoring script uses checked metadata and standard-library Python, not Gemini. Normal study does not need Python. `scripts/sync_shared_ui.py --source PATH_TO_LEARNPATH_FRONTEND_SRC` exports only the shared UI allowlist; it excludes the personal app, backend and private resources.
 
-1. Read **Start here** in the app. Refresh C++ quickly if the small tasks are comfortable; give pointers, memory and linked nodes extra attention.
-2. Follow the pattern order. Read the authored concept, draw the trace, inspect the assigned slide pages and use the selected reading/video focus. Do not finish an entire playlist first.
-3. Open the assigned problem on LeetCode and choose C++. Build a baseline, state an invariant and attempt the implementation yourself. After 20–30 minutes without progress, take one targeted hint and record the help honestly.
-4. Reattempt due problems from an empty editor. Explain edge cases and complexity. An accepted submission is not automatically an independent solve.
+The personal LearnPath remains a separate local application. This repository contains no personal database, ML/DL playlist data, book catalog, private practice files, credentials or browser progress. Its startup command does not start the personal app.
 
-The [curriculum](docs/CURRICULUM.md) gives the complete pattern/resource map. The [session plan](docs/SESSION_PLAN.md) names the lesson and question links for each of 90 roughly two-hour study days. The app contains both, with personal progress tracking. The plan is a sequence, not a promise that every learner finishes every topic in 90 consecutive calendar days.
+## Attribution
 
-The first month builds foundations; continue through the later patterns and retrieval over months two and three. With interviews three to five months away, reserve the remaining weeks for unseen mixed questions, timed explanations and target-role gaps. This covers the major core interview families, not all algorithms or every interview requirement. There is no requirement to complete a 500-question sheet.
-
-## Learn with a friend
-
-Both learners clone the same repository and agree on the next sessions. Attempt separately, then discuss the reasoning rather than exchange a complete solution first.
-
-In **Study together**, export a **friend snapshot** and send it to your friend yourself. They import it for side-by-side comparison. Snapshots omit personal notes and submission links; they never overwrite the importing learner's progress. This is file exchange, not live synchronization. No account connection or shared database is involved.
-
-Use **Export personal backup** to move your own results to another browser or computer. It includes your notes and submission links, so keep it private. **Restore personal backup** merges newer attempt records and preserves completed concepts/sessions from either copy. Old backups do not erase newer results.
-
-Progress lives in localStorage for that browser profile and origin. Clearing browser data removes it. Separate profiles are needed for separate learners on one computer. Back up regularly. `git pull` updates source but does not carry your browser progress to another machine. LeetCode login/submissions happen on LeetCode; the app does not authenticate with or scrape your account.
-
-## Maintain or verify
-
-```bash
-npm run check
-```
-
-Runs curriculum integrity checks, progress/backup tests, lint and TypeScript/production build. Tests cover separate approach records, unique counts, review dates, privacy of friend snapshots, backup conflict handling and invalid imports/links.
-
-To edit the course, change `scripts/lesson_notes.py` and `scripts/build_curriculum.py`, then install the optional authoring dependency and regenerate:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements-authoring.txt
-python scripts/build_curriculum.py
-npm run docs
-npm run check
-```
-
-On Windows activate with `.venv\Scripts\activate`. Normal use does **not** need these Python steps. Original handouts are already bundled; the generator can read them from `public/slides` without access to the author's computer. Preserve stable pattern/problem IDs when changing content. If changing the export schema or meaning of existing IDs, version the curriculum and add a migration rather than silently reinterpreting progress.
-
-External reading/video links require internet and can change. YouTube loads only on request; each video has an external fallback. The source audit checks official metadata and published chapter boundaries, not every video transcript or regional playback restriction. See [verification](docs/VERIFICATION.md) for the exact validation boundary.
-
-## Licenses and attribution
-
-Application code and original teaching notes: [MIT](LICENSE). **CS101 handouts retain CC BY-NC-SA 4.0 and their original author credits.** They are not relicensed under MIT. See [third-party notices](THIRD_PARTY_NOTICES.md) and the [handout hash manifest](docs/slides-manifest.json). External videos, articles and LeetCode statements remain on their creators' sites; their full content is not copied here.
-
-This edition contains DSA only. It does not include an existing LearnPath database, ML/DL playlists, personal progress, credentials, caches or a C++ execution service.
+Application code retains [MIT](LICENSE); external creators retain their content rights. The 10 original CS101 handouts retain **CC BY-NC-SA 4.0**, with instructor attribution and file hashes in [third-party notices](THIRD_PARTY_NOTICES.md) and [manifest](docs/slides-manifest.json). Their license is not replaced by MIT.

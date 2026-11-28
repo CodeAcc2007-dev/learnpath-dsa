@@ -1,1 +1,1 @@
-pypdf==6.21.2
+# Optional authoring uses the Python 3 standard library; no pip dependencies.
