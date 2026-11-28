@@ -263,6 +263,22 @@
   display: block;
   margin: 8px 0 10px;
 }
+.dsa-app .dsa-sidebar-bottom progress {
+  appearance: none;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--dsa-border);
+}
+.dsa-app .dsa-sidebar-bottom progress::-webkit-progress-bar {
+  background: var(--dsa-border);
+}
+.dsa-app .dsa-sidebar-bottom progress::-webkit-progress-value {
+  background: var(--dsa-green);
+}
+.dsa-app .dsa-sidebar-bottom progress::-moz-progress-bar {
+  background: var(--dsa-green);
+}
 .dsa-sidebar-bottom p {
   color: var(--dsa-muted);
 }
